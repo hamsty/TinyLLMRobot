@@ -1,0 +1,25 @@
+{
+  "prefix_token_ids": [
+    1,
+    2672,
+    29901
+  ],
+  "prefix_pieces": [
+    "<s>",
+    "\u2581IN",
+    ":"
+  ],
+  "suffix_token_ids": [
+    13,
+    12015,
+    29901
+  ],
+  "suffix_pieces": [
+    "<0x0A>",
+    "OUT",
+    ":"
+  ],
+  "num_tokens": 6,
+  "rom_words": 2048,
+  "rom_kb": 4.0
+}

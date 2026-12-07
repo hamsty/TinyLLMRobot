@@ -1,0 +1,60 @@
+{"id": "fwd_01", "utterance": "Move forward at 50 percent speed for 3 seconds.", "expected_command": "FWD|50|3", "action": "FWD", "intensity": 50, "duration": 3.0, "difficulty": "explicit"}
+{"id": "fwd_02", "utterance": "Drive forward at 80 percent power for 5 seconds.", "expected_command": "FWD|80|5", "action": "FWD", "intensity": 80, "duration": 5.0, "difficulty": "explicit"}
+{"id": "fwd_03", "utterance": "Go straight ahead at 30 percent for 2 seconds.", "expected_command": "FWD|30|2", "action": "FWD", "intensity": 30, "duration": 2.0, "difficulty": "explicit"}
+{"id": "fwd_04", "utterance": "Advance forward at 70 percent speed for 4 seconds.", "expected_command": "FWD|70|4", "action": "FWD", "intensity": 70, "duration": 4.0, "difficulty": "explicit"}
+{"id": "fwd_05", "utterance": "Move forward slowly for 3 seconds.", "expected_command": "FWD|25|3", "action": "FWD", "intensity": 25, "duration": 3.0, "difficulty": "implicit"}
+{"id": "fwd_06", "utterance": "Go forward fast for 2 seconds.", "expected_command": "FWD|80|2", "action": "FWD", "intensity": 80, "duration": 2.0, "difficulty": "implicit"}
+{"id": "fwd_07", "utterance": "Creep forward gently for a brief moment.", "expected_command": "FWD|20|1", "action": "FWD", "intensity": 20, "duration": 1.0, "difficulty": "implicit"}
+{"id": "fwd_08", "utterance": "Push forward at medium speed for a while.", "expected_command": "FWD|50|5", "action": "FWD", "intensity": 50, "duration": 5.0, "difficulty": "implicit"}
+{"id": "fwd_09", "utterance": "hey robot move forward please", "expected_command": "FWD|50|2", "action": "FWD", "intensity": 50, "duration": 2.0, "difficulty": "conversational"}
+{"id": "fwd_10", "utterance": "can you go straight ahead slowly for like four seconds", "expected_command": "FWD|25|4", "action": "FWD", "intensity": 25, "duration": 4.0, "difficulty": "conversational"}
+{"id": "bwd_01", "utterance": "Move backward at 40 percent speed for 2 seconds.", "expected_command": "BWD|40|2", "action": "BWD", "intensity": 40, "duration": 2.0, "difficulty": "explicit"}
+{"id": "bwd_02", "utterance": "Reverse at 60 percent power for 4 seconds.", "expected_command": "BWD|60|4", "action": "BWD", "intensity": 60, "duration": 4.0, "difficulty": "explicit"}
+{"id": "bwd_03", "utterance": "Back up at 20 percent speed for 3 seconds.", "expected_command": "BWD|20|3", "action": "BWD", "intensity": 20, "duration": 3.0, "difficulty": "explicit"}
+{"id": "bwd_04", "utterance": "Go backward at 75 percent for 5 seconds.", "expected_command": "BWD|75|5", "action": "BWD", "intensity": 75, "duration": 5.0, "difficulty": "explicit"}
+{"id": "bwd_05", "utterance": "Back up slowly for 2 seconds.", "expected_command": "BWD|25|2", "action": "BWD", "intensity": 25, "duration": 2.0, "difficulty": "implicit"}
+{"id": "bwd_06", "utterance": "Reverse quickly for 1 second.", "expected_command": "BWD|80|1", "action": "BWD", "intensity": 80, "duration": 1.0, "difficulty": "implicit"}
+{"id": "bwd_07", "utterance": "Move backward carefully for a short moment.", "expected_command": "BWD|25|1", "action": "BWD", "intensity": 25, "duration": 1.0, "difficulty": "implicit"}
+{"id": "bwd_08", "utterance": "Pull back moderately for a few seconds.", "expected_command": "BWD|50|3", "action": "BWD", "intensity": 50, "duration": 3.0, "difficulty": "implicit"}
+{"id": "bwd_09", "utterance": "robot please back up a little bit", "expected_command": "BWD|25|1", "action": "BWD", "intensity": 25, "duration": 1.0, "difficulty": "conversational"}
+{"id": "bwd_10", "utterance": "go backwards now for three seconds", "expected_command": "BWD|50|3", "action": "BWD", "intensity": 50, "duration": 3.0, "difficulty": "conversational"}
+{"id": "left_01", "utterance": "Turn left at 50 percent intensity for 2 seconds.", "expected_command": "LEFT|50|2", "action": "LEFT", "intensity": 50, "duration": 2.0, "difficulty": "explicit"}
+{"id": "left_02", "utterance": "Rotate left at 80 percent for 1 second.", "expected_command": "LEFT|80|1", "action": "LEFT", "intensity": 80, "duration": 1.0, "difficulty": "explicit"}
+{"id": "left_03", "utterance": "Steer left at 30 percent power for 3 seconds.", "expected_command": "LEFT|30|3", "action": "LEFT", "intensity": 30, "duration": 3.0, "difficulty": "explicit"}
+{"id": "left_04", "utterance": "Turn to the left at 90 percent for 2 seconds.", "expected_command": "LEFT|90|2", "action": "LEFT", "intensity": 90, "duration": 2.0, "difficulty": "explicit"}
+{"id": "left_05", "utterance": "Turn slightly left for 1 second.", "expected_command": "LEFT|25|1", "action": "LEFT", "intensity": 25, "duration": 1.0, "difficulty": "implicit"}
+{"id": "left_06", "utterance": "Make a sharp left turn for 2 seconds.", "expected_command": "LEFT|90|2", "action": "LEFT", "intensity": 90, "duration": 2.0, "difficulty": "implicit"}
+{"id": "left_07", "utterance": "Veer gently to the left for a brief moment.", "expected_command": "LEFT|25|1", "action": "LEFT", "intensity": 25, "duration": 1.0, "difficulty": "implicit"}
+{"id": "left_08", "utterance": "Spin left fast for 3 seconds.", "expected_command": "LEFT|80|3", "action": "LEFT", "intensity": 80, "duration": 3.0, "difficulty": "implicit"}
+{"id": "left_09", "utterance": "hey turn left please", "expected_command": "LEFT|50|2", "action": "LEFT", "intensity": 50, "duration": 2.0, "difficulty": "conversational"}
+{"id": "left_10", "utterance": "rotate to your left slowly for two seconds", "expected_command": "LEFT|25|2", "action": "LEFT", "intensity": 25, "duration": 2.0, "difficulty": "conversational"}
+{"id": "right_01", "utterance": "Turn right at 60 percent intensity for 2 seconds.", "expected_command": "RIGHT|60|2", "action": "RIGHT", "intensity": 60, "duration": 2.0, "difficulty": "explicit"}
+{"id": "right_02", "utterance": "Rotate right at 90 percent for 1 second.", "expected_command": "RIGHT|90|1", "action": "RIGHT", "intensity": 90, "duration": 1.0, "difficulty": "explicit"}
+{"id": "right_03", "utterance": "Steer right at 25 percent power for 4 seconds.", "expected_command": "RIGHT|25|4", "action": "RIGHT", "intensity": 25, "duration": 4.0, "difficulty": "explicit"}
+{"id": "right_04", "utterance": "Turn to the right at 70 percent for 3 seconds.", "expected_command": "RIGHT|70|3", "action": "RIGHT", "intensity": 70, "duration": 3.0, "difficulty": "explicit"}
+{"id": "right_05", "utterance": "Turn gently right for 2 seconds.", "expected_command": "RIGHT|25|2", "action": "RIGHT", "intensity": 25, "duration": 2.0, "difficulty": "implicit"}
+{"id": "right_06", "utterance": "Make a hard right turn for 1 second.", "expected_command": "RIGHT|90|1", "action": "RIGHT", "intensity": 90, "duration": 1.0, "difficulty": "implicit"}
+{"id": "right_07", "utterance": "Curve slightly to the right for a moment.", "expected_command": "RIGHT|25|1", "action": "RIGHT", "intensity": 25, "duration": 1.0, "difficulty": "implicit"}
+{"id": "right_08", "utterance": "Rotate right quickly for a few seconds.", "expected_command": "RIGHT|80|3", "action": "RIGHT", "intensity": 80, "duration": 3.0, "difficulty": "implicit"}
+{"id": "right_09", "utterance": "robot turn right now", "expected_command": "RIGHT|50|2", "action": "RIGHT", "intensity": 50, "duration": 2.0, "difficulty": "conversational"}
+{"id": "right_10", "utterance": "could you steer right hard for one second", "expected_command": "RIGHT|90|1", "action": "RIGHT", "intensity": 90, "duration": 1.0, "difficulty": "conversational"}
+{"id": "run_01", "utterance": "Run forward for 5 seconds.", "expected_command": "RUN|100|5", "action": "RUN", "intensity": 100, "duration": 5.0, "difficulty": "explicit"}
+{"id": "run_02", "utterance": "Sprint ahead for 3 seconds.", "expected_command": "RUN|100|3", "action": "RUN", "intensity": 100, "duration": 3.0, "difficulty": "explicit"}
+{"id": "run_03", "utterance": "Run at full speed for 4 seconds.", "expected_command": "RUN|100|4", "action": "RUN", "intensity": 100, "duration": 4.0, "difficulty": "explicit"}
+{"id": "run_04", "utterance": "Dash forward for 2 seconds.", "expected_command": "RUN|100|2", "action": "RUN", "intensity": 100, "duration": 2.0, "difficulty": "explicit"}
+{"id": "run_05", "utterance": "Run for a brief moment.", "expected_command": "RUN|100|1", "action": "RUN", "intensity": 100, "duration": 1.0, "difficulty": "implicit"}
+{"id": "run_06", "utterance": "Go at maximum speed for a few seconds.", "expected_command": "RUN|100|3", "action": "RUN", "intensity": 100, "duration": 3.0, "difficulty": "implicit"}
+{"id": "run_07", "utterance": "Sprint forward for a while.", "expected_command": "RUN|100|5", "action": "RUN", "intensity": 100, "duration": 5.0, "difficulty": "implicit"}
+{"id": "run_08", "utterance": "Full throttle ahead for a couple of seconds.", "expected_command": "RUN|100|2", "action": "RUN", "intensity": 100, "duration": 2.0, "difficulty": "implicit"}
+{"id": "run_09", "utterance": "hey robot run!", "expected_command": "RUN|100|2", "action": "RUN", "intensity": 100, "duration": 2.0, "difficulty": "conversational"}
+{"id": "run_10", "utterance": "hurry up and run for six seconds", "expected_command": "RUN|100|6", "action": "RUN", "intensity": 100, "duration": 6.0, "difficulty": "conversational"}
+{"id": "stop_01", "utterance": "Stop.", "expected_command": "STOP|0|0", "action": "STOP", "intensity": 0, "duration": 0.0, "difficulty": "explicit"}
+{"id": "stop_02", "utterance": "Stop immediately.", "expected_command": "STOP|0|0", "action": "STOP", "intensity": 0, "duration": 0.0, "difficulty": "explicit"}
+{"id": "stop_03", "utterance": "Halt all movement now.", "expected_command": "STOP|0|0", "action": "STOP", "intensity": 0, "duration": 0.0, "difficulty": "explicit"}
+{"id": "stop_04", "utterance": "Emergency stop.", "expected_command": "STOP|0|0", "action": "STOP", "intensity": 0, "duration": 0.0, "difficulty": "explicit"}
+{"id": "stop_05", "utterance": "Freeze right there.", "expected_command": "STOP|0|0", "action": "STOP", "intensity": 0, "duration": 0.0, "difficulty": "implicit"}
+{"id": "stop_06", "utterance": "Brake and stand still.", "expected_command": "STOP|0|0", "action": "STOP", "intensity": 0, "duration": 0.0, "difficulty": "implicit"}
+{"id": "stop_07", "utterance": "Do not move.", "expected_command": "STOP|0|0", "action": "STOP", "intensity": 0, "duration": 0.0, "difficulty": "implicit"}
+{"id": "stop_08", "utterance": "Cancel movement and stay put.", "expected_command": "STOP|0|0", "action": "STOP", "intensity": 0, "duration": 0.0, "difficulty": "implicit"}
+{"id": "stop_09", "utterance": "hey robot stop right now", "expected_command": "STOP|0|0", "action": "STOP", "intensity": 0, "duration": 0.0, "difficulty": "conversational"}
+{"id": "stop_10", "utterance": "whoa hold on stop moving please", "expected_command": "STOP|0|0", "action": "STOP", "intensity": 0, "duration": 0.0, "difficulty": "conversational"}

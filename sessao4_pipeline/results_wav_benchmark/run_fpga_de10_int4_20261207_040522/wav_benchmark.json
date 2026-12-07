@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-12-07T04:06:26",
+  "backend": "fpga_de10",
+  "precision": "int4",
+  "head_mode": "pruned",
+  "whisper_model": "base",
+  "whisper_task": "transcribe",
+  "num_clips": 41,
+  "strict_valid_rate": 0.926829268292683,
+  "action_accuracy": 0.8780487804878049,
+  "strict_exact_match": 0.8780487804878049,
+  "avg_stt_ms": 1464.63,
+  "avg_llm_hw_ms": 25.65,
+  "avg_llm_ttft_ms": 8.85,
+  "avg_llm_wall_ms": 78.26,
+  "avg_reaction_ms": 1545.76,
+  "avg_chip_energy_mj": 10.93,
+  "by_category": {
+    "clean": {
+      "count": 38,
+      "strict_valid_rate": 0.9473684210526315,
+      "action_accuracy": 0.9473684210526315,
+      "strict_exact_match": 0.9473684210526315,
+      "avg_reaction_ms": 1537.1
+    },
+    "pt": {
+      "count": 3,
+      "strict_valid_rate": 0.6666666666666666,
+      "action_accuracy": 0.0,
+      "strict_exact_match": 0.0,
+      "avg_reaction_ms": 1655.6
+    }
+  }
+}

@@ -1,0 +1,12 @@
+Power Analyzer Status : Successful - Mon Dec  7 01:39:37 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : de10_lite_tiny_llm
+Top-level Entity Name : de10_lite_tiny_llm_top
+Family : MAX 10
+Device : 10M50DAF484C7G
+Power Models : Final
+Total Thermal Power Dissipation : 426.28 mW
+Core Dynamic Thermal Power Dissipation : 257.16 mW
+Core Static Thermal Power Dissipation : 99.15 mW
+I/O Thermal Power Dissipation : 69.97 mW
+Power Estimation Confidence : Low: user provided insufficient toggle rate data

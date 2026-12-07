@@ -1,0 +1,263 @@
+[
+  {
+    "device": "de10_lite_max10",
+    "clk_mhz": 50.0,
+    "precision": "fixed_q4_12",
+    "avg_hw_total_ms": 2852.57,
+    "avg_hw_ttft_ms": 1978.07,
+    "avg_wall_ms": 2991.7,
+    "avg_hw_tokens_per_s": 2.38,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 1.0,
+      "relaxed_valid_rate": 1.0,
+      "action_accuracy": 1.0,
+      "strict_exact_match": 1.0,
+      "operational_match": 1.0,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 1.0,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 1.0,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 1.0,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 10,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  {
+    "device": "de10_lite_max10",
+    "clk_mhz": 50.0,
+    "precision": "int8",
+    "avg_hw_total_ms": 1767.43,
+    "avg_hw_ttft_ms": 1225.29,
+    "avg_wall_ms": 1906.67,
+    "avg_hw_tokens_per_s": 3.85,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 1.0,
+      "relaxed_valid_rate": 1.0,
+      "action_accuracy": 1.0,
+      "strict_exact_match": 1.0,
+      "operational_match": 1.0,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 1.0,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 1.0,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 1.0,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 10,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  {
+    "device": "de10_lite_max10",
+    "clk_mhz": 50.0,
+    "precision": "int4",
+    "avg_hw_total_ms": 1244.86,
+    "avg_hw_ttft_ms": 864.09,
+    "avg_wall_ms": 1383.63,
+    "avg_hw_tokens_per_s": 5.44,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 0.9833,
+      "relaxed_valid_rate": 0.9833,
+      "action_accuracy": 0.9833,
+      "strict_exact_match": 0.9833,
+      "operational_match": 0.9833,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 0.9833,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 0.9833,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 0.9,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 9,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 1
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  }
+]

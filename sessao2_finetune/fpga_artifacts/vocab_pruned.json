@@ -1,0 +1,139 @@
+{
+  "pruned_vocab_size": 22,
+  "eos_vocab_id": 2,
+  "eos_local_id": 0,
+  "tokens": [
+    {
+      "local_id": 0,
+      "vocab_id": 2,
+      "token_piece": "</s>",
+      "decoded": "</s>"
+    },
+    {
+      "local_id": 1,
+      "vocab_id": 350,
+      "token_piece": "▁B",
+      "decoded": "B"
+    },
+    {
+      "local_id": 2,
+      "vocab_id": 383,
+      "token_piece": "▁F",
+      "decoded": "F"
+    },
+    {
+      "local_id": 3,
+      "vocab_id": 390,
+      "token_piece": "▁R",
+      "decoded": "R"
+    },
+    {
+      "local_id": 4,
+      "vocab_id": 4590,
+      "token_piece": "OP",
+      "decoded": "OP"
+    },
+    {
+      "local_id": 5,
+      "vocab_id": 6850,
+      "token_piece": "▁ST",
+      "decoded": "ST"
+    },
+    {
+      "local_id": 6,
+      "vocab_id": 19246,
+      "token_piece": "▁LEFT",
+      "decoded": "LEFT"
+    },
+    {
+      "local_id": 7,
+      "vocab_id": 22530,
+      "token_piece": "IGHT",
+      "decoded": "IGHT"
+    },
+    {
+      "local_id": 8,
+      "vocab_id": 24668,
+      "token_piece": "WD",
+      "decoded": "WD"
+    },
+    {
+      "local_id": 9,
+      "vocab_id": 27694,
+      "token_piece": "▁RUN",
+      "decoded": "RUN"
+    },
+    {
+      "local_id": 10,
+      "vocab_id": 29889,
+      "token_piece": ".",
+      "decoded": "."
+    },
+    {
+      "local_id": 11,
+      "vocab_id": 29896,
+      "token_piece": "1",
+      "decoded": "1"
+    },
+    {
+      "local_id": 12,
+      "vocab_id": 29900,
+      "token_piece": "0",
+      "decoded": "0"
+    },
+    {
+      "local_id": 13,
+      "vocab_id": 29906,
+      "token_piece": "2",
+      "decoded": "2"
+    },
+    {
+      "local_id": 14,
+      "vocab_id": 29929,
+      "token_piece": "9",
+      "decoded": "9"
+    },
+    {
+      "local_id": 15,
+      "vocab_id": 29941,
+      "token_piece": "3",
+      "decoded": "3"
+    },
+    {
+      "local_id": 16,
+      "vocab_id": 29945,
+      "token_piece": "5",
+      "decoded": "5"
+    },
+    {
+      "local_id": 17,
+      "vocab_id": 29946,
+      "token_piece": "4",
+      "decoded": "4"
+    },
+    {
+      "local_id": 18,
+      "vocab_id": 29947,
+      "token_piece": "8",
+      "decoded": "8"
+    },
+    {
+      "local_id": 19,
+      "vocab_id": 29953,
+      "token_piece": "6",
+      "decoded": "6"
+    },
+    {
+      "local_id": 20,
+      "vocab_id": 29955,
+      "token_piece": "7",
+      "decoded": "7"
+    },
+    {
+      "local_id": 21,
+      "vocab_id": 29989,
+      "token_piece": "|",
+      "decoded": "|"
+    }
+  ]
+}

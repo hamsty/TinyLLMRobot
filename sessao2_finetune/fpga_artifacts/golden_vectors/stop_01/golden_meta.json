@@ -1,0 +1,60 @@
+{
+  "id": "stop_01",
+  "utterance": "Stop.",
+  "prompt": "IN: Stop.\nOUT:",
+  "expected_command": "STOP|0|0",
+  "fixed_q4_12_predicted_command": "STOP|0|0",
+  "match_exact": true,
+  "prompt_input_ids": [
+    1,
+    2672,
+    29901,
+    22303,
+    29889,
+    13,
+    12015,
+    29901
+  ],
+  "generated_vocab_ids": [
+    6850,
+    4590,
+    29989,
+    29900,
+    29989,
+    29900
+  ],
+  "generated_local_ids": [
+    5,
+    4,
+    21,
+    12,
+    21,
+    12
+  ],
+  "step0_pred_local_id": 5,
+  "step0_pred_vocab_id": 6850,
+  "step0_logits_q8_8_int16": [
+    -2583,
+    -1529,
+    192,
+    -885,
+    -2082,
+    5327,
+    -417,
+    -4798,
+    -1766,
+    252,
+    -2510,
+    -4288,
+    -3063,
+    -2283,
+    -2818,
+    -3203,
+    -2923,
+    -3159,
+    -3555,
+    -2050,
+    -2584,
+    552
+  ]
+}

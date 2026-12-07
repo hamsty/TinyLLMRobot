@@ -1,0 +1,1000 @@
+{
+  "fpga_target": "Terasic DE10-Lite (Intel MAX 10 10M50DAF484C7G)",
+  "sdram_base_words": {
+    "fixed_q4_12": "0x000000",
+    "fixed_q8_8": "0x100000",
+    "int8": "0x200000",
+    "int4": "0x280000",
+    "fp16": "0x300000",
+    "fp32": "0x400000",
+    "embed_tokens": "0x600000",
+    "full_head_slot": "0xD00000"
+  },
+  "architecture": {
+    "hidden_size": 192,
+    "intermediate_size": 1024,
+    "num_hidden_layers": 1,
+    "num_attention_heads": 2,
+    "num_key_value_heads": 1,
+    "full_lm_head_vocab": 32000,
+    "pruned_lm_head_vocab": 22,
+    "rms_norm_eps": 1e-05
+  },
+  "formats": {
+    "fixed_q4_12": {
+      "sdram_base_word": 0,
+      "core_bytes": 1410432,
+      "core_words": 705216,
+      "core_kb": 1377.38,
+      "core_file": "weights_fixed_q4_12/sdram_core_q4_12.bin",
+      "full_head_slot_word": 13631488,
+      "full_head_weight_bytes": 12288000,
+      "full_head_scale_bytes": 0,
+      "full_head_scale_word_offset": 6144000,
+      "full_head_total_mb": 11.719,
+      "full_head_file": "weights_fixed_q4_12/sdram_full_head_q4_12.bin",
+      "full_head_meta": {
+        "dtype": "int16_Q4.12",
+        "clipped_weights": 0
+      },
+      "tensors": [
+        {
+          "name": "input_layernorm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 0,
+          "sdram_word_offset": 0,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "q_proj",
+          "shape": [
+            192,
+            192
+          ],
+          "weight_bytes": 73728,
+          "scale_bytes": 0,
+          "sdram_offset": 384,
+          "sdram_word_offset": 192,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "k_proj",
+          "shape": [
+            96,
+            192
+          ],
+          "weight_bytes": 36864,
+          "scale_bytes": 0,
+          "sdram_offset": 74112,
+          "sdram_word_offset": 37056,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "v_proj",
+          "shape": [
+            96,
+            192
+          ],
+          "weight_bytes": 36864,
+          "scale_bytes": 0,
+          "sdram_offset": 110976,
+          "sdram_word_offset": 55488,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "o_proj",
+          "shape": [
+            192,
+            192
+          ],
+          "weight_bytes": 73728,
+          "scale_bytes": 0,
+          "sdram_offset": 147840,
+          "sdram_word_offset": 73920,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "post_attention_layernorm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 221568,
+          "sdram_word_offset": 110784,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "gate_proj",
+          "shape": [
+            1024,
+            192
+          ],
+          "weight_bytes": 393216,
+          "scale_bytes": 0,
+          "sdram_offset": 221952,
+          "sdram_word_offset": 110976,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "up_proj",
+          "shape": [
+            1024,
+            192
+          ],
+          "weight_bytes": 393216,
+          "scale_bytes": 0,
+          "sdram_offset": 615168,
+          "sdram_word_offset": 307584,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "down_proj",
+          "shape": [
+            192,
+            1024
+          ],
+          "weight_bytes": 393216,
+          "scale_bytes": 0,
+          "sdram_offset": 1008384,
+          "sdram_word_offset": 504192,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "final_norm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 1401600,
+          "sdram_word_offset": 700800,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "lm_head_pruned",
+          "shape": [
+            22,
+            192
+          ],
+          "weight_bytes": 8448,
+          "scale_bytes": 0,
+          "sdram_offset": 1401984,
+          "sdram_word_offset": 700992,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        }
+      ]
+    },
+    "fixed_q8_8": {
+      "sdram_base_word": 1048576,
+      "core_bytes": 1410432,
+      "core_words": 705216,
+      "core_kb": 1377.38,
+      "core_file": "weights_fixed_q8_8/sdram_core_q8_8.bin",
+      "full_head_slot_word": 13631488,
+      "full_head_weight_bytes": 12288000,
+      "full_head_scale_bytes": 0,
+      "full_head_scale_word_offset": 6144000,
+      "full_head_total_mb": 11.719,
+      "full_head_file": "weights_fixed_q8_8/sdram_full_head_q8_8.bin",
+      "full_head_meta": {
+        "dtype": "int16_Q8.8",
+        "clipped_weights": 0
+      },
+      "tensors": [
+        {
+          "name": "input_layernorm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 0,
+          "sdram_word_offset": 0,
+          "dtype": "int16_Q8.8",
+          "clipped_weights": 0
+        },
+        {
+          "name": "q_proj",
+          "shape": [
+            192,
+            192
+          ],
+          "weight_bytes": 73728,
+          "scale_bytes": 0,
+          "sdram_offset": 384,
+          "sdram_word_offset": 192,
+          "dtype": "int16_Q8.8",
+          "clipped_weights": 0
+        },
+        {
+          "name": "k_proj",
+          "shape": [
+            96,
+            192
+          ],
+          "weight_bytes": 36864,
+          "scale_bytes": 0,
+          "sdram_offset": 74112,
+          "sdram_word_offset": 37056,
+          "dtype": "int16_Q8.8",
+          "clipped_weights": 0
+        },
+        {
+          "name": "v_proj",
+          "shape": [
+            96,
+            192
+          ],
+          "weight_bytes": 36864,
+          "scale_bytes": 0,
+          "sdram_offset": 110976,
+          "sdram_word_offset": 55488,
+          "dtype": "int16_Q8.8",
+          "clipped_weights": 0
+        },
+        {
+          "name": "o_proj",
+          "shape": [
+            192,
+            192
+          ],
+          "weight_bytes": 73728,
+          "scale_bytes": 0,
+          "sdram_offset": 147840,
+          "sdram_word_offset": 73920,
+          "dtype": "int16_Q8.8",
+          "clipped_weights": 0
+        },
+        {
+          "name": "post_attention_layernorm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 221568,
+          "sdram_word_offset": 110784,
+          "dtype": "int16_Q8.8",
+          "clipped_weights": 0
+        },
+        {
+          "name": "gate_proj",
+          "shape": [
+            1024,
+            192
+          ],
+          "weight_bytes": 393216,
+          "scale_bytes": 0,
+          "sdram_offset": 221952,
+          "sdram_word_offset": 110976,
+          "dtype": "int16_Q8.8",
+          "clipped_weights": 0
+        },
+        {
+          "name": "up_proj",
+          "shape": [
+            1024,
+            192
+          ],
+          "weight_bytes": 393216,
+          "scale_bytes": 0,
+          "sdram_offset": 615168,
+          "sdram_word_offset": 307584,
+          "dtype": "int16_Q8.8",
+          "clipped_weights": 0
+        },
+        {
+          "name": "down_proj",
+          "shape": [
+            192,
+            1024
+          ],
+          "weight_bytes": 393216,
+          "scale_bytes": 0,
+          "sdram_offset": 1008384,
+          "sdram_word_offset": 504192,
+          "dtype": "int16_Q8.8",
+          "clipped_weights": 0
+        },
+        {
+          "name": "final_norm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 1401600,
+          "sdram_word_offset": 700800,
+          "dtype": "int16_Q8.8",
+          "clipped_weights": 0
+        },
+        {
+          "name": "lm_head_pruned",
+          "shape": [
+            22,
+            192
+          ],
+          "weight_bytes": 8448,
+          "scale_bytes": 0,
+          "sdram_offset": 1401984,
+          "sdram_word_offset": 700992,
+          "dtype": "int16_Q8.8",
+          "clipped_weights": 0
+        }
+      ]
+    },
+    "int8": {
+      "sdram_base_word": 2097152,
+      "core_bytes": 711468,
+      "core_words": 355734,
+      "core_kb": 694.79,
+      "core_file": "weights_int8/sdram_core_int8.bin",
+      "full_head_slot_word": 13631488,
+      "full_head_weight_bytes": 6144000,
+      "full_head_scale_bytes": 64000,
+      "full_head_scale_word_offset": 3072000,
+      "full_head_total_mb": 5.92,
+      "full_head_file": "weights_int8/sdram_full_head_int8.bin",
+      "full_head_meta": {
+        "dtype": "int8_per_channel + fp16_scale"
+      },
+      "tensors": [
+        {
+          "name": "input_layernorm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 0,
+          "sdram_word_offset": 0,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "q_proj",
+          "shape": [
+            192,
+            192
+          ],
+          "weight_bytes": 36864,
+          "scale_bytes": 384,
+          "sdram_offset": 384,
+          "sdram_word_offset": 192,
+          "dtype": "int8_per_channel + fp16_scale",
+          "scale_offset": 37248,
+          "scale_word_offset": 18624
+        },
+        {
+          "name": "k_proj",
+          "shape": [
+            96,
+            192
+          ],
+          "weight_bytes": 18432,
+          "scale_bytes": 192,
+          "sdram_offset": 37632,
+          "sdram_word_offset": 18816,
+          "dtype": "int8_per_channel + fp16_scale",
+          "scale_offset": 56064,
+          "scale_word_offset": 28032
+        },
+        {
+          "name": "v_proj",
+          "shape": [
+            96,
+            192
+          ],
+          "weight_bytes": 18432,
+          "scale_bytes": 192,
+          "sdram_offset": 56256,
+          "sdram_word_offset": 28128,
+          "dtype": "int8_per_channel + fp16_scale",
+          "scale_offset": 74688,
+          "scale_word_offset": 37344
+        },
+        {
+          "name": "o_proj",
+          "shape": [
+            192,
+            192
+          ],
+          "weight_bytes": 36864,
+          "scale_bytes": 384,
+          "sdram_offset": 74880,
+          "sdram_word_offset": 37440,
+          "dtype": "int8_per_channel + fp16_scale",
+          "scale_offset": 111744,
+          "scale_word_offset": 55872
+        },
+        {
+          "name": "post_attention_layernorm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 112128,
+          "sdram_word_offset": 56064,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "gate_proj",
+          "shape": [
+            1024,
+            192
+          ],
+          "weight_bytes": 196608,
+          "scale_bytes": 2048,
+          "sdram_offset": 112512,
+          "sdram_word_offset": 56256,
+          "dtype": "int8_per_channel + fp16_scale",
+          "scale_offset": 309120,
+          "scale_word_offset": 154560
+        },
+        {
+          "name": "up_proj",
+          "shape": [
+            1024,
+            192
+          ],
+          "weight_bytes": 196608,
+          "scale_bytes": 2048,
+          "sdram_offset": 311168,
+          "sdram_word_offset": 155584,
+          "dtype": "int8_per_channel + fp16_scale",
+          "scale_offset": 507776,
+          "scale_word_offset": 253888
+        },
+        {
+          "name": "down_proj",
+          "shape": [
+            192,
+            1024
+          ],
+          "weight_bytes": 196608,
+          "scale_bytes": 384,
+          "sdram_offset": 509824,
+          "sdram_word_offset": 254912,
+          "dtype": "int8_per_channel + fp16_scale",
+          "scale_offset": 706432,
+          "scale_word_offset": 353216
+        },
+        {
+          "name": "final_norm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 706816,
+          "sdram_word_offset": 353408,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "lm_head_pruned",
+          "shape": [
+            22,
+            192
+          ],
+          "weight_bytes": 4224,
+          "scale_bytes": 44,
+          "sdram_offset": 707200,
+          "sdram_word_offset": 353600,
+          "dtype": "int8_per_channel + fp16_scale",
+          "scale_offset": 711424,
+          "scale_word_offset": 355712
+        }
+      ]
+    },
+    "int4": {
+      "sdram_base_word": 2621440,
+      "core_bytes": 397512,
+      "core_words": 198756,
+      "core_kb": 388.2,
+      "core_file": "weights_int4/sdram_core_int4.bin",
+      "full_head_slot_word": 13631488,
+      "full_head_weight_bytes": 3072000,
+      "full_head_scale_bytes": 384000,
+      "full_head_scale_word_offset": 1536000,
+      "full_head_total_mb": 3.296,
+      "full_head_file": "weights_int4/sdram_full_head_int4.bin",
+      "full_head_meta": {
+        "dtype": "uint8_packed_2x_int4 + fp16_group_scale",
+        "padded_in": 192,
+        "group_size": 32
+      },
+      "tensors": [
+        {
+          "name": "input_layernorm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 0,
+          "sdram_word_offset": 0,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "q_proj",
+          "shape": [
+            192,
+            192
+          ],
+          "weight_bytes": 18432,
+          "scale_bytes": 2304,
+          "sdram_offset": 384,
+          "sdram_word_offset": 192,
+          "dtype": "uint8_packed_2x_int4 + fp16_group_scale",
+          "padded_in": 192,
+          "group_size": 32,
+          "scale_offset": 18816,
+          "scale_word_offset": 9408
+        },
+        {
+          "name": "k_proj",
+          "shape": [
+            96,
+            192
+          ],
+          "weight_bytes": 9216,
+          "scale_bytes": 1152,
+          "sdram_offset": 21120,
+          "sdram_word_offset": 10560,
+          "dtype": "uint8_packed_2x_int4 + fp16_group_scale",
+          "padded_in": 192,
+          "group_size": 32,
+          "scale_offset": 30336,
+          "scale_word_offset": 15168
+        },
+        {
+          "name": "v_proj",
+          "shape": [
+            96,
+            192
+          ],
+          "weight_bytes": 9216,
+          "scale_bytes": 1152,
+          "sdram_offset": 31488,
+          "sdram_word_offset": 15744,
+          "dtype": "uint8_packed_2x_int4 + fp16_group_scale",
+          "padded_in": 192,
+          "group_size": 32,
+          "scale_offset": 40704,
+          "scale_word_offset": 20352
+        },
+        {
+          "name": "o_proj",
+          "shape": [
+            192,
+            192
+          ],
+          "weight_bytes": 18432,
+          "scale_bytes": 2304,
+          "sdram_offset": 41856,
+          "sdram_word_offset": 20928,
+          "dtype": "uint8_packed_2x_int4 + fp16_group_scale",
+          "padded_in": 192,
+          "group_size": 32,
+          "scale_offset": 60288,
+          "scale_word_offset": 30144
+        },
+        {
+          "name": "post_attention_layernorm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 62592,
+          "sdram_word_offset": 31296,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "gate_proj",
+          "shape": [
+            1024,
+            192
+          ],
+          "weight_bytes": 98304,
+          "scale_bytes": 12288,
+          "sdram_offset": 62976,
+          "sdram_word_offset": 31488,
+          "dtype": "uint8_packed_2x_int4 + fp16_group_scale",
+          "padded_in": 192,
+          "group_size": 32,
+          "scale_offset": 161280,
+          "scale_word_offset": 80640
+        },
+        {
+          "name": "up_proj",
+          "shape": [
+            1024,
+            192
+          ],
+          "weight_bytes": 98304,
+          "scale_bytes": 12288,
+          "sdram_offset": 173568,
+          "sdram_word_offset": 86784,
+          "dtype": "uint8_packed_2x_int4 + fp16_group_scale",
+          "padded_in": 192,
+          "group_size": 32,
+          "scale_offset": 271872,
+          "scale_word_offset": 135936
+        },
+        {
+          "name": "down_proj",
+          "shape": [
+            192,
+            1024
+          ],
+          "weight_bytes": 98304,
+          "scale_bytes": 12288,
+          "sdram_offset": 284160,
+          "sdram_word_offset": 142080,
+          "dtype": "uint8_packed_2x_int4 + fp16_group_scale",
+          "padded_in": 1024,
+          "group_size": 32,
+          "scale_offset": 382464,
+          "scale_word_offset": 191232
+        },
+        {
+          "name": "final_norm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 394752,
+          "sdram_word_offset": 197376,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "lm_head_pruned",
+          "shape": [
+            22,
+            192
+          ],
+          "weight_bytes": 2112,
+          "scale_bytes": 264,
+          "sdram_offset": 395136,
+          "sdram_word_offset": 197568,
+          "dtype": "uint8_packed_2x_int4 + fp16_group_scale",
+          "padded_in": 192,
+          "group_size": 32,
+          "scale_offset": 397248,
+          "scale_word_offset": 198624
+        }
+      ]
+    },
+    "fp16": {
+      "sdram_base_word": 3145728,
+      "core_bytes": 1410432,
+      "core_words": 705216,
+      "core_kb": 1377.38,
+      "core_file": "weights_fp16/sdram_core_fp16.bin",
+      "full_head_slot_word": 13631488,
+      "full_head_weight_bytes": 12288000,
+      "full_head_scale_bytes": 0,
+      "full_head_scale_word_offset": 6144000,
+      "full_head_total_mb": 11.719,
+      "full_head_file": "weights_fp16/sdram_full_head_fp16.bin",
+      "full_head_meta": {
+        "dtype": "ieee754_fp16"
+      },
+      "tensors": [
+        {
+          "name": "input_layernorm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 0,
+          "sdram_word_offset": 0,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "q_proj",
+          "shape": [
+            192,
+            192
+          ],
+          "weight_bytes": 73728,
+          "scale_bytes": 0,
+          "sdram_offset": 384,
+          "sdram_word_offset": 192,
+          "dtype": "ieee754_fp16"
+        },
+        {
+          "name": "k_proj",
+          "shape": [
+            96,
+            192
+          ],
+          "weight_bytes": 36864,
+          "scale_bytes": 0,
+          "sdram_offset": 74112,
+          "sdram_word_offset": 37056,
+          "dtype": "ieee754_fp16"
+        },
+        {
+          "name": "v_proj",
+          "shape": [
+            96,
+            192
+          ],
+          "weight_bytes": 36864,
+          "scale_bytes": 0,
+          "sdram_offset": 110976,
+          "sdram_word_offset": 55488,
+          "dtype": "ieee754_fp16"
+        },
+        {
+          "name": "o_proj",
+          "shape": [
+            192,
+            192
+          ],
+          "weight_bytes": 73728,
+          "scale_bytes": 0,
+          "sdram_offset": 147840,
+          "sdram_word_offset": 73920,
+          "dtype": "ieee754_fp16"
+        },
+        {
+          "name": "post_attention_layernorm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 221568,
+          "sdram_word_offset": 110784,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "gate_proj",
+          "shape": [
+            1024,
+            192
+          ],
+          "weight_bytes": 393216,
+          "scale_bytes": 0,
+          "sdram_offset": 221952,
+          "sdram_word_offset": 110976,
+          "dtype": "ieee754_fp16"
+        },
+        {
+          "name": "up_proj",
+          "shape": [
+            1024,
+            192
+          ],
+          "weight_bytes": 393216,
+          "scale_bytes": 0,
+          "sdram_offset": 615168,
+          "sdram_word_offset": 307584,
+          "dtype": "ieee754_fp16"
+        },
+        {
+          "name": "down_proj",
+          "shape": [
+            192,
+            1024
+          ],
+          "weight_bytes": 393216,
+          "scale_bytes": 0,
+          "sdram_offset": 1008384,
+          "sdram_word_offset": 504192,
+          "dtype": "ieee754_fp16"
+        },
+        {
+          "name": "final_norm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 1401600,
+          "sdram_word_offset": 700800,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "lm_head_pruned",
+          "shape": [
+            22,
+            192
+          ],
+          "weight_bytes": 8448,
+          "scale_bytes": 0,
+          "sdram_offset": 1401984,
+          "sdram_word_offset": 700992,
+          "dtype": "ieee754_fp16"
+        }
+      ]
+    },
+    "fp32": {
+      "sdram_base_word": 4194304,
+      "core_bytes": 2819712,
+      "core_words": 1409856,
+      "core_kb": 2753.62,
+      "core_file": "weights_fp32/sdram_core_fp32.bin",
+      "full_head_slot_word": 13631488,
+      "full_head_weight_bytes": 24576000,
+      "full_head_scale_bytes": 0,
+      "full_head_scale_word_offset": 12288000,
+      "full_head_total_mb": 23.438,
+      "full_head_file": "weights_fp32/sdram_full_head_fp32.bin",
+      "full_head_meta": {
+        "dtype": "ieee754_fp32"
+      },
+      "tensors": [
+        {
+          "name": "input_layernorm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 0,
+          "sdram_word_offset": 0,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "q_proj",
+          "shape": [
+            192,
+            192
+          ],
+          "weight_bytes": 147456,
+          "scale_bytes": 0,
+          "sdram_offset": 384,
+          "sdram_word_offset": 192,
+          "dtype": "ieee754_fp32"
+        },
+        {
+          "name": "k_proj",
+          "shape": [
+            96,
+            192
+          ],
+          "weight_bytes": 73728,
+          "scale_bytes": 0,
+          "sdram_offset": 147840,
+          "sdram_word_offset": 73920,
+          "dtype": "ieee754_fp32"
+        },
+        {
+          "name": "v_proj",
+          "shape": [
+            96,
+            192
+          ],
+          "weight_bytes": 73728,
+          "scale_bytes": 0,
+          "sdram_offset": 221568,
+          "sdram_word_offset": 110784,
+          "dtype": "ieee754_fp32"
+        },
+        {
+          "name": "o_proj",
+          "shape": [
+            192,
+            192
+          ],
+          "weight_bytes": 147456,
+          "scale_bytes": 0,
+          "sdram_offset": 295296,
+          "sdram_word_offset": 147648,
+          "dtype": "ieee754_fp32"
+        },
+        {
+          "name": "post_attention_layernorm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 442752,
+          "sdram_word_offset": 221376,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "gate_proj",
+          "shape": [
+            1024,
+            192
+          ],
+          "weight_bytes": 786432,
+          "scale_bytes": 0,
+          "sdram_offset": 443136,
+          "sdram_word_offset": 221568,
+          "dtype": "ieee754_fp32"
+        },
+        {
+          "name": "up_proj",
+          "shape": [
+            1024,
+            192
+          ],
+          "weight_bytes": 786432,
+          "scale_bytes": 0,
+          "sdram_offset": 1229568,
+          "sdram_word_offset": 614784,
+          "dtype": "ieee754_fp32"
+        },
+        {
+          "name": "down_proj",
+          "shape": [
+            192,
+            1024
+          ],
+          "weight_bytes": 786432,
+          "scale_bytes": 0,
+          "sdram_offset": 2016000,
+          "sdram_word_offset": 1008000,
+          "dtype": "ieee754_fp32"
+        },
+        {
+          "name": "final_norm",
+          "shape": [
+            192
+          ],
+          "weight_bytes": 384,
+          "scale_bytes": 0,
+          "sdram_offset": 2802432,
+          "sdram_word_offset": 1401216,
+          "dtype": "int16_Q4.12",
+          "clipped_weights": 0
+        },
+        {
+          "name": "lm_head_pruned",
+          "shape": [
+            22,
+            192
+          ],
+          "weight_bytes": 16896,
+          "scale_bytes": 0,
+          "sdram_offset": 2802816,
+          "sdram_word_offset": 1401408,
+          "dtype": "ieee754_fp32"
+        }
+      ]
+    }
+  },
+  "embed_tokens": {
+    "sdram_base_word": 6291456,
+    "bytes": 12288000,
+    "mb": 11.719,
+    "clipped": 0,
+    "file": "weights_fixed_q4_12/embed_tokens.bin"
+  }
+}

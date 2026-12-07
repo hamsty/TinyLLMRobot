@@ -1,0 +1,190 @@
+
+State Machine - |de10_lite_tiny_llm_top|u_state
+Name u_state.U_LOGIT_TX_HI u_state.U_LOGIT_TX_LO u_state.U_LOGIT_RD u_state.U_TX_WAIT u_state.U_TX_SEND u_state.U_CORE_WAIT u_state.U_BATCH_SLOT u_state.U_BATCH_TOK_HI u_state.U_BATCH_TOK_LO u_state.U_BATCH_SRC u_state.U_EMB_HI u_state.U_EMB_LO u_state.U_RD_SDRAM_WAIT u_state.U_RD_SDRAM_REQ u_state.U_WR_SDRAM_WAIT u_state.U_WR_SDRAM_REQ u_state.U_WR_HI u_state.U_WR_LO u_state.U_HDR u_state.U_GET_OP u_state.U_SYNC 
+u_state.U_SYNC 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+u_state.U_GET_OP 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+u_state.U_HDR 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+u_state.U_WR_LO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+u_state.U_WR_HI 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+u_state.U_WR_SDRAM_REQ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+u_state.U_WR_SDRAM_WAIT 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+u_state.U_RD_SDRAM_REQ 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+u_state.U_RD_SDRAM_WAIT 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+u_state.U_EMB_LO 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+u_state.U_EMB_HI 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+u_state.U_BATCH_SRC 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+u_state.U_BATCH_TOK_LO 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+u_state.U_BATCH_TOK_HI 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+u_state.U_BATCH_SLOT 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+u_state.U_CORE_WAIT 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+u_state.U_TX_SEND 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+u_state.U_TX_WAIT 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+u_state.U_LOGIT_RD 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+u_state.U_LOGIT_TX_LO 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+u_state.U_LOGIT_TX_HI 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |de10_lite_tiny_llm_top|tiny_llm_core:u_core|state
+Name state.S_DONE state.S_LM_HEAD state.S_FNORM state.S_RES2_WR state.S_RES2_RD state.S_DOWN_PROJ state.S_SWIGLU state.S_UP_PROJ state.S_GATE_PROJ state.S_NORM2 state.S_RES1_WR state.S_RES1_RD state.S_O_PROJ state.S_ATTN state.S_ROPE_K state.S_ROPE_Q state.S_V_PROJ state.S_K_PROJ state.S_Q_PROJ state.S_NORM1 state.S_PREF_WR state.S_PREF_RD state.S_EMB_STREAM state.S_EMB_REQ state.S_EMB_DISP state.S_IDLE 
+state.S_IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.S_EMB_DISP 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state.S_EMB_REQ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state.S_EMB_STREAM 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state.S_PREF_RD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state.S_PREF_WR 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state.S_NORM1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state.S_Q_PROJ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state.S_K_PROJ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state.S_V_PROJ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state.S_ROPE_Q 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state.S_ROPE_K 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state.S_ATTN 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_O_PROJ 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_RES1_RD 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_RES1_WR 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_NORM2 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_GATE_PROJ 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_UP_PROJ 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_SWIGLU 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_DOWN_PROJ 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_RES2_RD 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_RES2_WR 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_FNORM 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_LM_HEAD 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.S_DONE 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |de10_lite_tiny_llm_top|tiny_llm_core:u_core|swiglu_unit:u_swiglu|state
+Name state.ST_MUL state.ST_LUT state.ST_READ state.ST_IDLE state.ST_DONE 
+state.ST_IDLE 0 0 0 0 0 
+state.ST_READ 0 0 1 1 0 
+state.ST_LUT 0 1 0 1 0 
+state.ST_MUL 1 0 0 1 0 
+state.ST_DONE 0 0 0 1 1 
+
+State Machine - |de10_lite_tiny_llm_top|tiny_llm_core:u_core|attention_unit:u_attn|state
+Name state.ST_DONE state.ST_CTX_WR state.ST_CTX_ACC state.ST_CTX_RD state.ST_DIV_RUN state.ST_DIV_INIT state.ST_DIV_RD state.ST_EXP_STEP state.ST_EXP_LUT state.ST_EXP_RD state.ST_SCORE_DONE state.ST_SCORE_ACC state.ST_SCORE_RD state.ST_STORE_KV_W state.ST_STORE_KV_R state.ST_IDLE 
+state.ST_IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.ST_STORE_KV_R 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state.ST_STORE_KV_W 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state.ST_SCORE_RD 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state.ST_SCORE_ACC 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state.ST_SCORE_DONE 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state.ST_EXP_RD 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state.ST_EXP_LUT 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state.ST_EXP_STEP 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state.ST_DIV_RD 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state.ST_DIV_INIT 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state.ST_DIV_RUN 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state.ST_CTX_RD 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+state.ST_CTX_ACC 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.ST_CTX_WR 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |de10_lite_tiny_llm_top|tiny_llm_core:u_core|rope_unit:u_rope|state
+Name state.ST_DONE state.ST_WR_R1 state.ST_WR_R0 state.ST_COMPUTE state.ST_RD_X1 state.ST_RD_X0 state.ST_IDLE 
+state.ST_IDLE 0 0 0 0 0 0 0 
+state.ST_RD_X0 0 0 0 0 0 1 1 
+state.ST_RD_X1 0 0 0 0 1 0 1 
+state.ST_COMPUTE 0 0 0 1 0 0 1 
+state.ST_WR_R0 0 0 1 0 0 0 1 
+state.ST_WR_R1 0 1 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 1 
+
+State Machine - |de10_lite_tiny_llm_top|tiny_llm_core:u_core|gemv_engine:u_gemv|state
+Name state.ST_DONE state.ST_TILE_DRAIN state.ST_FP_PAIR_W state.ST_FP_WAIT state.ST_FP_FLUSH state.ST_STREAM state.ST_REQ_W state.ST_LOAD_S state.ST_REQ_S state.ST_TILE_PREP state.ST_IDLE 
+state.ST_IDLE 0 0 0 0 0 0 0 0 0 0 0 
+state.ST_TILE_PREP 0 0 0 0 0 0 0 0 0 1 1 
+state.ST_REQ_S 0 0 0 0 0 0 0 0 1 0 1 
+state.ST_LOAD_S 0 0 0 0 0 0 0 1 0 0 1 
+state.ST_REQ_W 0 0 0 0 0 0 1 0 0 0 1 
+state.ST_STREAM 0 0 0 0 0 1 0 0 0 0 1 
+state.ST_FP_FLUSH 0 0 0 0 1 0 0 0 0 0 1 
+state.ST_FP_WAIT 0 0 0 1 0 0 0 0 0 0 1 
+state.ST_FP_PAIR_W 0 0 1 0 0 0 0 0 0 0 1 
+state.ST_TILE_DRAIN 0 1 0 0 0 0 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |de10_lite_tiny_llm_top|tiny_llm_core:u_core|gemv_engine:u_gemv|fp32_mac:u_fpmac3|red_state
+Name red_state.RED_WAIT_FINAL red_state.RED_FINAL red_state.RED_WAIT_PAIRS red_state.RED_PAIR1 red_state.RED_PAIR0 red_state.RED_DRAIN red_state.RED_IDLE 
+red_state.RED_IDLE 0 0 0 0 0 0 0 
+red_state.RED_DRAIN 0 0 0 0 0 1 1 
+red_state.RED_PAIR0 0 0 0 0 1 0 1 
+red_state.RED_PAIR1 0 0 0 1 0 0 1 
+red_state.RED_WAIT_PAIRS 0 0 1 0 0 0 1 
+red_state.RED_FINAL 0 1 0 0 0 0 1 
+red_state.RED_WAIT_FINAL 1 0 0 0 0 0 1 
+
+State Machine - |de10_lite_tiny_llm_top|tiny_llm_core:u_core|gemv_engine:u_gemv|fp32_mac:u_fpmac2|red_state
+Name red_state.RED_WAIT_FINAL red_state.RED_FINAL red_state.RED_WAIT_PAIRS red_state.RED_PAIR1 red_state.RED_PAIR0 red_state.RED_DRAIN red_state.RED_IDLE 
+red_state.RED_IDLE 0 0 0 0 0 0 0 
+red_state.RED_DRAIN 0 0 0 0 0 1 1 
+red_state.RED_PAIR0 0 0 0 0 1 0 1 
+red_state.RED_PAIR1 0 0 0 1 0 0 1 
+red_state.RED_WAIT_PAIRS 0 0 1 0 0 0 1 
+red_state.RED_FINAL 0 1 0 0 0 0 1 
+red_state.RED_WAIT_FINAL 1 0 0 0 0 0 1 
+
+State Machine - |de10_lite_tiny_llm_top|tiny_llm_core:u_core|gemv_engine:u_gemv|fp32_mac:u_fpmac1|red_state
+Name red_state.RED_WAIT_FINAL red_state.RED_FINAL red_state.RED_WAIT_PAIRS red_state.RED_PAIR1 red_state.RED_PAIR0 red_state.RED_DRAIN red_state.RED_IDLE 
+red_state.RED_IDLE 0 0 0 0 0 0 0 
+red_state.RED_DRAIN 0 0 0 0 0 1 1 
+red_state.RED_PAIR0 0 0 0 0 1 0 1 
+red_state.RED_PAIR1 0 0 0 1 0 0 1 
+red_state.RED_WAIT_PAIRS 0 0 1 0 0 0 1 
+red_state.RED_FINAL 0 1 0 0 0 0 1 
+red_state.RED_WAIT_FINAL 1 0 0 0 0 0 1 
+
+State Machine - |de10_lite_tiny_llm_top|tiny_llm_core:u_core|gemv_engine:u_gemv|fp32_mac:u_fpmac0|red_state
+Name red_state.RED_WAIT_FINAL red_state.RED_FINAL red_state.RED_WAIT_PAIRS red_state.RED_PAIR1 red_state.RED_PAIR0 red_state.RED_DRAIN red_state.RED_IDLE 
+red_state.RED_IDLE 0 0 0 0 0 0 0 
+red_state.RED_DRAIN 0 0 0 0 0 1 1 
+red_state.RED_PAIR0 0 0 0 0 1 0 1 
+red_state.RED_PAIR1 0 0 0 1 0 0 1 
+red_state.RED_WAIT_PAIRS 0 0 1 0 0 0 1 
+red_state.RED_FINAL 0 1 0 0 0 0 1 
+red_state.RED_WAIT_FINAL 1 0 0 0 0 0 1 
+
+State Machine - |de10_lite_tiny_llm_top|tiny_llm_core:u_core|rms_norm:u_rms_norm|state
+Name state.ST_DONE state.ST_FLUSH3 state.ST_FLUSH2 state.ST_FLUSH1 state.ST_STREAM_W state.ST_REQ_W state.ST_LUT_READ state.ST_CLZ_LUT state.ST_MEAN state.ST_SQ_ACC state.ST_SQ_ADDR state.ST_IDLE 
+state.ST_IDLE 0 0 0 0 0 0 0 0 0 0 0 0 
+state.ST_SQ_ADDR 0 0 0 0 0 0 0 0 0 0 1 1 
+state.ST_SQ_ACC 0 0 0 0 0 0 0 0 0 1 0 1 
+state.ST_MEAN 0 0 0 0 0 0 0 0 1 0 0 1 
+state.ST_CLZ_LUT 0 0 0 0 0 0 0 1 0 0 0 1 
+state.ST_LUT_READ 0 0 0 0 0 0 1 0 0 0 0 1 
+state.ST_REQ_W 0 0 0 0 0 1 0 0 0 0 0 1 
+state.ST_STREAM_W 0 0 0 0 1 0 0 0 0 0 0 1 
+state.ST_FLUSH1 0 0 0 1 0 0 0 0 0 0 0 1 
+state.ST_FLUSH2 0 0 1 0 0 0 0 0 0 0 0 1 
+state.ST_FLUSH3 0 1 0 0 0 0 0 0 0 0 0 1 
+state.ST_DONE 1 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |de10_lite_tiny_llm_top|sdram_ctrl_100m:u_sdram|state
+Name state.ST_REFRESH state.ST_REF_PRE state.ST_WRITE_REC state.ST_WRITE_CMD state.ST_READ_DRAIN state.ST_READ_BURST state.ST_ACTIVATE state.ST_PRECHARGE state.ST_IDLE state.ST_INIT_LMR state.ST_INIT_REF2 state.ST_INIT_REF1 state.ST_INIT_PRE state.ST_INIT_WAIT 
+state.ST_INIT_WAIT 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.ST_INIT_PRE 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state.ST_INIT_REF1 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state.ST_INIT_REF2 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state.ST_INIT_LMR 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state.ST_IDLE 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state.ST_PRECHARGE 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state.ST_ACTIVATE 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state.ST_READ_BURST 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state.ST_READ_DRAIN 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state.ST_WRITE_CMD 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state.ST_WRITE_REC 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state.ST_REF_PRE 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+state.ST_REFRESH 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |de10_lite_tiny_llm_top|uart_tx:u_uart_tx|state
+Name state.ST_STOP state.ST_DATA state.ST_START state.ST_IDLE 
+state.ST_IDLE 0 0 0 0 
+state.ST_START 0 0 1 1 
+state.ST_DATA 0 1 0 1 
+state.ST_STOP 1 0 0 1 
+
+State Machine - |de10_lite_tiny_llm_top|uart_rx:u_uart_rx|state
+Name state.ST_STOP state.ST_DATA state.ST_START state.ST_IDLE 
+state.ST_IDLE 0 0 0 0 
+state.ST_START 0 0 1 1 
+state.ST_DATA 0 1 0 1 
+state.ST_STOP 1 0 0 1 

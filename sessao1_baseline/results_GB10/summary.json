@@ -1,0 +1,3140 @@
+{
+  "session": "session_1_baseline_no_finetuning",
+  "hardware": {
+    "timestamp": "2026-12-02T13:27:43",
+    "os": "Linux-6.17.0-1021-nvidia-aarch64-with-glibc2.39",
+    "machine": "aarch64",
+    "processor": "aarch64",
+    "cpu_count_logical": 20,
+    "python_version": "3.12.3",
+    "torch_version": "2.13.0+cu130",
+    "transformers_version": "5.13.0",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpu_name": "NVIDIA GB10",
+    "gpu_total_memory_gb": 121.69
+  },
+  "config": {
+    "model_path": "/home/talles/experimentos_PLN/Tiny-LLM",
+    "dataset": "/home/talles/experimentos_PLN/sessao1_baseline/data/eval_commands.jsonl",
+    "num_samples": 6,
+    "quick": true,
+    "devices": [
+      "cpu",
+      "cuda"
+    ],
+    "precisions": [
+      "fp32",
+      "fp16",
+      "int8",
+      "int4",
+      "fixed_q4_12",
+      "fixed_q8_8"
+    ],
+    "prompt_modes": [
+      "zero_shot",
+      "few_shot"
+    ],
+    "max_new_tokens": 16,
+    "warmup_runs": 1,
+    "repeats": 1,
+    "quantize_embeddings": true,
+    "int4_group_size": 32
+  },
+  "decision_gate": {
+    "decision": "PROCEED_TO_SESSION_2_FINETUNING",
+    "reasons": [
+      "strict_valid_rate=0.0% < 85%",
+      "action_accuracy=0.0% < 85%",
+      "operational_match=0.0% < 75%"
+    ],
+    "thresholds": {
+      "min_valid_format_rate": 0.85,
+      "min_action_accuracy": 0.85,
+      "min_operational_match": 0.75
+    },
+    "best_config": {
+      "device": "cpu",
+      "precision": "fp32",
+      "prompt_mode": "zero_shot"
+    }
+  },
+  "results": [
+    {
+      "status": "ok",
+      "device": "cpu",
+      "precision": "fp32",
+      "prompt_mode": "zero_shot",
+      "load_time_s": 1.994,
+      "quantization": {
+        "precision": "fp32",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 51955968,
+        "total_weight_mb": 49.5491,
+        "transformer_weight_bytes": 2803968,
+        "transformer_weight_mb": 2.6741,
+        "quantized_linear_layers": 0,
+        "quantized_embeddings": 0,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "compute_dtype": "float32"
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 168.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 15.114,
+        "avg_tpot_ms": 4.503,
+        "avg_total_ms": 82.655,
+        "p50_total_ms": 76.007,
+        "p95_total_ms": 112.067,
+        "throughput_tokens_per_s": 193.58,
+        "peak_vram_mb": null,
+        "process_rss_mb": 872.58
+      },
+      "energy": {
+        "power_source": "unavailable",
+        "monitor_duration_s": 0.5017,
+        "power_samples": 0,
+        "avg_power_w": null,
+        "peak_power_w": null,
+        "total_energy_j": null,
+        "energy_per_inference_mj": null,
+        "tokens_per_joule": null
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cpu_fp32_zero_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cpu",
+      "precision": "fp32",
+      "prompt_mode": "few_shot",
+      "load_time_s": 0.024,
+      "quantization": {
+        "precision": "fp32",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 51955968,
+        "total_weight_mb": 49.5491,
+        "transformer_weight_bytes": 2803968,
+        "transformer_weight_mb": 2.6741,
+        "quantized_linear_layers": 0,
+        "quantized_embeddings": 0,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "compute_dtype": "float32"
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 296.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 26.835,
+        "avg_tpot_ms": 4.844,
+        "avg_total_ms": 99.498,
+        "p50_total_ms": 97.727,
+        "p95_total_ms": 121.39,
+        "throughput_tokens_per_s": 160.81,
+        "peak_vram_mb": null,
+        "process_rss_mb": 950.73
+      },
+      "energy": {
+        "power_source": "unavailable",
+        "monitor_duration_s": 0.605,
+        "power_samples": 0,
+        "avg_power_w": null,
+        "peak_power_w": null,
+        "total_energy_j": null,
+        "energy_per_inference_mj": null,
+        "tokens_per_joule": null
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cpu_fp32_few_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cpu",
+      "precision": "fp16",
+      "prompt_mode": "zero_shot",
+      "load_time_s": 0.035,
+      "quantization": {
+        "precision": "fp16",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 25977984,
+        "total_weight_mb": 24.7745,
+        "transformer_weight_bytes": 1401984,
+        "transformer_weight_mb": 1.337,
+        "quantized_linear_layers": 0,
+        "quantized_embeddings": 0,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "compute_dtype": "float16"
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 168.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 21.57,
+        "avg_tpot_ms": 20.123,
+        "avg_total_ms": 323.416,
+        "p50_total_ms": 321.774,
+        "p95_total_ms": 361.183,
+        "throughput_tokens_per_s": 49.47,
+        "peak_vram_mb": null,
+        "process_rss_mb": 832.66
+      },
+      "energy": {
+        "power_source": "unavailable",
+        "monitor_duration_s": 1.9472,
+        "power_samples": 0,
+        "avg_power_w": null,
+        "peak_power_w": null,
+        "total_energy_j": null,
+        "energy_per_inference_mj": null,
+        "tokens_per_joule": null
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cpu_fp16_zero_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cpu",
+      "precision": "fp16",
+      "prompt_mode": "few_shot",
+      "load_time_s": 0.03,
+      "quantization": {
+        "precision": "fp16",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 25977984,
+        "total_weight_mb": 24.7745,
+        "transformer_weight_bytes": 1401984,
+        "transformer_weight_mb": 1.337,
+        "quantized_linear_layers": 0,
+        "quantized_embeddings": 0,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "compute_dtype": "float16"
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 296.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 36.787,
+        "avg_tpot_ms": 18.005,
+        "avg_total_ms": 306.867,
+        "p50_total_ms": 300.612,
+        "p95_total_ms": 333.716,
+        "throughput_tokens_per_s": 52.14,
+        "peak_vram_mb": null,
+        "process_rss_mb": 831.79
+      },
+      "energy": {
+        "power_source": "unavailable",
+        "monitor_duration_s": 1.8484,
+        "power_samples": 0,
+        "avg_power_w": null,
+        "peak_power_w": null,
+        "total_energy_j": null,
+        "energy_per_inference_mj": null,
+        "tokens_per_joule": null
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cpu_fp16_few_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cpu",
+      "precision": "int8",
+      "prompt_mode": "zero_shot",
+      "load_time_s": 0.042,
+      "quantization": {
+        "precision": "int8",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 13124352,
+        "total_weight_mb": 12.5164,
+        "transformer_weight_bytes": 708352,
+        "transformer_weight_mb": 0.6755,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 168.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 18.886,
+        "avg_tpot_ms": 8.316,
+        "avg_total_ms": 143.619,
+        "p50_total_ms": 147.074,
+        "p95_total_ms": 166.407,
+        "throughput_tokens_per_s": 111.41,
+        "peak_vram_mb": null,
+        "process_rss_mb": 911.92
+      },
+      "energy": {
+        "power_source": "unavailable",
+        "monitor_duration_s": 0.8681,
+        "power_samples": 0,
+        "avg_power_w": null,
+        "peak_power_w": null,
+        "total_energy_j": null,
+        "energy_per_inference_mj": null,
+        "tokens_per_joule": null
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cpu_int8_zero_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cpu",
+      "precision": "int8",
+      "prompt_mode": "few_shot",
+      "load_time_s": 0.036,
+      "quantization": {
+        "precision": "int8",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 13124352,
+        "total_weight_mb": 12.5164,
+        "transformer_weight_bytes": 708352,
+        "transformer_weight_mb": 0.6755,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 296.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 32.691,
+        "avg_tpot_ms": 7.591,
+        "avg_total_ms": 146.556,
+        "p50_total_ms": 149.554,
+        "p95_total_ms": 169.895,
+        "throughput_tokens_per_s": 109.17,
+        "peak_vram_mb": null,
+        "process_rss_mb": 918.73
+      },
+      "energy": {
+        "power_source": "unavailable",
+        "monitor_duration_s": 0.8877,
+        "power_samples": 0,
+        "avg_power_w": null,
+        "peak_power_w": null,
+        "total_energy_j": null,
+        "energy_per_inference_mj": null,
+        "tokens_per_joule": null
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cpu_int8_few_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cpu",
+      "precision": "int4",
+      "prompt_mode": "zero_shot",
+      "load_time_s": 0.073,
+      "quantization": {
+        "precision": "int4",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 7308288,
+        "total_weight_mb": 6.9697,
+        "transformer_weight_bytes": 396288,
+        "transformer_weight_mb": 0.3779,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true,
+          "group_size": 32
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 168.33,
+        "avg_output_tokens": 8,
+        "total_generated_tokens": 48,
+        "avg_ttft_ms": 20.799,
+        "avg_tpot_ms": 11.099,
+        "avg_total_ms": 98.49,
+        "p50_total_ms": 84.76,
+        "p95_total_ms": 141.181,
+        "throughput_tokens_per_s": 81.23,
+        "peak_vram_mb": null,
+        "process_rss_mb": 875.57
+      },
+      "energy": {
+        "power_source": "unavailable",
+        "monitor_duration_s": 0.5968,
+        "power_samples": 0,
+        "avg_power_w": null,
+        "peak_power_w": null,
+        "total_energy_j": null,
+        "energy_per_inference_mj": null,
+        "tokens_per_joule": null
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cpu_int4_zero_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cpu",
+      "precision": "int4",
+      "prompt_mode": "few_shot",
+      "load_time_s": 0.085,
+      "quantization": {
+        "precision": "int4",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 7308288,
+        "total_weight_mb": 6.9697,
+        "transformer_weight_bytes": 396288,
+        "transformer_weight_mb": 0.3779,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true,
+          "group_size": 32
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 296.33,
+        "avg_output_tokens": 10.33,
+        "total_generated_tokens": 62,
+        "avg_ttft_ms": 31.421,
+        "avg_tpot_ms": 10.493,
+        "avg_total_ms": 129.358,
+        "p50_total_ms": 118.314,
+        "p95_total_ms": 170.243,
+        "throughput_tokens_per_s": 79.88,
+        "peak_vram_mb": null,
+        "process_rss_mb": 868.7
+      },
+      "energy": {
+        "power_source": "unavailable",
+        "monitor_duration_s": 0.7838,
+        "power_samples": 0,
+        "avg_power_w": null,
+        "peak_power_w": null,
+        "total_energy_j": null,
+        "energy_per_inference_mj": null,
+        "tokens_per_joule": null
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cpu_int4_few_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cpu",
+      "precision": "fixed_q4_12",
+      "prompt_mode": "zero_shot",
+      "load_time_s": 0.058,
+      "quantization": {
+        "precision": "fixed_q4_12",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 25979136,
+        "total_weight_mb": 24.7756,
+        "transformer_weight_bytes": 1403136,
+        "transformer_weight_mb": 1.3381,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true,
+          "weight_format": "Q4.12 (int16)",
+          "activation_format": "Q8.8 (int16)"
+        }
+      },
+      "fixed_point_activation_stats": {
+        "act_clipped_count": 0,
+        "act_elements_total": 40902400,
+        "act_clip_rate_pct": 0.0
+      },
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 168.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 34.945,
+        "avg_tpot_ms": 10.961,
+        "avg_total_ms": 199.36,
+        "p50_total_ms": 176.898,
+        "p95_total_ms": 285.524,
+        "throughput_tokens_per_s": 80.26,
+        "peak_vram_mb": null,
+        "process_rss_mb": 897.16
+      },
+      "energy": {
+        "power_source": "unavailable",
+        "monitor_duration_s": 1.2017,
+        "power_samples": 0,
+        "avg_power_w": null,
+        "peak_power_w": null,
+        "total_energy_j": null,
+        "energy_per_inference_mj": null,
+        "tokens_per_joule": null
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cpu_fixed_q4_12_zero_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cpu",
+      "precision": "fixed_q4_12",
+      "prompt_mode": "few_shot",
+      "load_time_s": 0.038,
+      "quantization": {
+        "precision": "fixed_q4_12",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 25979136,
+        "total_weight_mb": 24.7756,
+        "transformer_weight_bytes": 1403136,
+        "transformer_weight_mb": 1.3381,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true,
+          "weight_format": "Q4.12 (int16)",
+          "activation_format": "Q8.8 (int16)"
+        }
+      },
+      "fixed_point_activation_stats": {
+        "act_clipped_count": 0,
+        "act_elements_total": 69459712,
+        "act_clip_rate_pct": 0.0
+      },
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 296.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 50.114,
+        "avg_tpot_ms": 10.326,
+        "avg_total_ms": 205.009,
+        "p50_total_ms": 188.34,
+        "p95_total_ms": 261.899,
+        "throughput_tokens_per_s": 78.05,
+        "peak_vram_mb": null,
+        "process_rss_mb": 1094.18
+      },
+      "energy": {
+        "power_source": "unavailable",
+        "monitor_duration_s": 1.2368,
+        "power_samples": 0,
+        "avg_power_w": null,
+        "peak_power_w": null,
+        "total_energy_j": null,
+        "energy_per_inference_mj": null,
+        "tokens_per_joule": null
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cpu_fixed_q4_12_few_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cpu",
+      "precision": "fixed_q8_8",
+      "prompt_mode": "zero_shot",
+      "load_time_s": 0.038,
+      "quantization": {
+        "precision": "fixed_q8_8",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 25979136,
+        "total_weight_mb": 24.7756,
+        "transformer_weight_bytes": 1403136,
+        "transformer_weight_mb": 1.3381,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true,
+          "weight_format": "Q8.8 (int16)",
+          "activation_format": "Q8.8 (int16)"
+        }
+      },
+      "fixed_point_activation_stats": {
+        "act_clipped_count": 0,
+        "act_elements_total": 40902400,
+        "act_clip_rate_pct": 0.0
+      },
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 168.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 33.668,
+        "avg_tpot_ms": 9.043,
+        "avg_total_ms": 169.32,
+        "p50_total_ms": 147.517,
+        "p95_total_ms": 239.608,
+        "throughput_tokens_per_s": 94.5,
+        "peak_vram_mb": null,
+        "process_rss_mb": 935.19
+      },
+      "energy": {
+        "power_source": "unavailable",
+        "monitor_duration_s": 1.0213,
+        "power_samples": 0,
+        "avg_power_w": null,
+        "peak_power_w": null,
+        "total_energy_j": null,
+        "energy_per_inference_mj": null,
+        "tokens_per_joule": null
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cpu_fixed_q8_8_zero_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cpu",
+      "precision": "fixed_q8_8",
+      "prompt_mode": "few_shot",
+      "load_time_s": 0.04,
+      "quantization": {
+        "precision": "fixed_q8_8",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 25979136,
+        "total_weight_mb": 24.7756,
+        "transformer_weight_bytes": 1403136,
+        "transformer_weight_mb": 1.3381,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true,
+          "weight_format": "Q8.8 (int16)",
+          "activation_format": "Q8.8 (int16)"
+        }
+      },
+      "fixed_point_activation_stats": {
+        "act_clipped_count": 0,
+        "act_elements_total": 69459712,
+        "act_clip_rate_pct": 0.0
+      },
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 296.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 49.525,
+        "avg_tpot_ms": 11.803,
+        "avg_total_ms": 226.576,
+        "p50_total_ms": 205.981,
+        "p95_total_ms": 318.648,
+        "throughput_tokens_per_s": 70.62,
+        "peak_vram_mb": null,
+        "process_rss_mb": 1095.23
+      },
+      "energy": {
+        "power_source": "unavailable",
+        "monitor_duration_s": 1.3676,
+        "power_samples": 0,
+        "avg_power_w": null,
+        "peak_power_w": null,
+        "total_energy_j": null,
+        "energy_per_inference_mj": null,
+        "tokens_per_joule": null
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cpu_fixed_q8_8_few_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cuda",
+      "precision": "fp32",
+      "prompt_mode": "zero_shot",
+      "load_time_s": 0.565,
+      "quantization": {
+        "precision": "fp32",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 51955968,
+        "total_weight_mb": 49.5491,
+        "transformer_weight_bytes": 2803968,
+        "transformer_weight_mb": 2.6741,
+        "quantized_linear_layers": 0,
+        "quantized_embeddings": 0,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "compute_dtype": "float32"
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 168.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 26.639,
+        "avg_tpot_ms": 1.231,
+        "avg_total_ms": 45.108,
+        "p50_total_ms": 20.742,
+        "p95_total_ms": 131.174,
+        "throughput_tokens_per_s": 354.7,
+        "peak_vram_mb": 104.19,
+        "process_rss_mb": 1650.31
+      },
+      "energy": {
+        "power_source": "nvidia-smi",
+        "monitor_duration_s": 0.3041,
+        "power_samples": 6,
+        "avg_power_w": 13.92,
+        "peak_power_w": 14.33,
+        "total_energy_j": 4.3452,
+        "energy_per_inference_mj": 724.197,
+        "tokens_per_joule": 22.093
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cuda_fp32_zero_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cuda",
+      "precision": "fp32",
+      "prompt_mode": "few_shot",
+      "load_time_s": 0.028,
+      "quantization": {
+        "precision": "fp32",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 51955968,
+        "total_weight_mb": 49.5491,
+        "transformer_weight_bytes": 2803968,
+        "transformer_weight_mb": 2.6741,
+        "quantized_linear_layers": 0,
+        "quantized_embeddings": 0,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "compute_dtype": "float32"
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 296.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 2.502,
+        "avg_tpot_ms": 1.234,
+        "avg_total_ms": 21.016,
+        "p50_total_ms": 20.798,
+        "p95_total_ms": 22.835,
+        "throughput_tokens_per_s": 761.31,
+        "peak_vram_mb": 120.19,
+        "process_rss_mb": 1698.36
+      },
+      "energy": {
+        "power_source": "nvidia-smi",
+        "monitor_duration_s": 0.1716,
+        "power_samples": 4,
+        "avg_power_w": 15.025,
+        "peak_power_w": 15.6,
+        "total_energy_j": 2.5446,
+        "energy_per_inference_mj": 424.1068,
+        "tokens_per_joule": 37.726
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cuda_fp32_few_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cuda",
+      "precision": "fp16",
+      "prompt_mode": "zero_shot",
+      "load_time_s": 0.034,
+      "quantization": {
+        "precision": "fp16",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 25977984,
+        "total_weight_mb": 24.7745,
+        "transformer_weight_bytes": 1401984,
+        "transformer_weight_mb": 1.337,
+        "quantized_linear_layers": 0,
+        "quantized_embeddings": 0,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "compute_dtype": "float16"
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 168.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 8.491,
+        "avg_tpot_ms": 5.43,
+        "avg_total_ms": 89.948,
+        "p50_total_ms": 87.954,
+        "p95_total_ms": 99.509,
+        "throughput_tokens_per_s": 177.88,
+        "peak_vram_mb": 67.96,
+        "process_rss_mb": 2030.22
+      },
+      "energy": {
+        "power_source": "nvidia-smi",
+        "monitor_duration_s": 0.589,
+        "power_samples": 9,
+        "avg_power_w": 14.1556,
+        "peak_power_w": 15.02,
+        "total_energy_j": 8.3002,
+        "energy_per_inference_mj": 1383.3729,
+        "tokens_per_joule": 11.566
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cuda_fp16_zero_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cuda",
+      "precision": "fp16",
+      "prompt_mode": "few_shot",
+      "load_time_s": 0.04,
+      "quantization": {
+        "precision": "fp16",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 25977984,
+        "total_weight_mb": 24.7745,
+        "transformer_weight_bytes": 1401984,
+        "transformer_weight_mb": 1.337,
+        "quantized_linear_layers": 0,
+        "quantized_embeddings": 0,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "compute_dtype": "float16"
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 296.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 5.99,
+        "avg_tpot_ms": 5.416,
+        "avg_total_ms": 87.226,
+        "p50_total_ms": 86.028,
+        "p95_total_ms": 91.022,
+        "throughput_tokens_per_s": 183.43,
+        "peak_vram_mb": 75.87,
+        "process_rss_mb": 1984.02
+      },
+      "energy": {
+        "power_source": "nvidia-smi",
+        "monitor_duration_s": 0.5698,
+        "power_samples": 9,
+        "avg_power_w": 15.13,
+        "peak_power_w": 15.2,
+        "total_energy_j": 8.62,
+        "energy_per_inference_mj": 1436.6593,
+        "tokens_per_joule": 11.137
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cuda_fp16_few_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cuda",
+      "precision": "int8",
+      "prompt_mode": "zero_shot",
+      "load_time_s": 0.044,
+      "quantization": {
+        "precision": "int8",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 13124352,
+        "total_weight_mb": 12.5164,
+        "transformer_weight_bytes": 708352,
+        "transformer_weight_mb": 0.6755,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 168.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 2.545,
+        "avg_tpot_ms": 1.856,
+        "avg_total_ms": 30.39,
+        "p50_total_ms": 30.683,
+        "p95_total_ms": 31.663,
+        "throughput_tokens_per_s": 526.49,
+        "peak_vram_mb": 113.77,
+        "process_rss_mb": 2038.84
+      },
+      "energy": {
+        "power_source": "nvidia-smi",
+        "monitor_duration_s": 0.216,
+        "power_samples": 5,
+        "avg_power_w": 15.994,
+        "peak_power_w": 16.66,
+        "total_energy_j": 3.6581,
+        "energy_per_inference_mj": 609.6802,
+        "tokens_per_joule": 26.243
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cuda_int8_zero_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cuda",
+      "precision": "int8",
+      "prompt_mode": "few_shot",
+      "load_time_s": 0.062,
+      "quantization": {
+        "precision": "int8",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 13124352,
+        "total_weight_mb": 12.5164,
+        "transformer_weight_bytes": 708352,
+        "transformer_weight_mb": 0.6755,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 296.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 2.92,
+        "avg_tpot_ms": 1.814,
+        "avg_total_ms": 30.127,
+        "p50_total_ms": 29.985,
+        "p95_total_ms": 31.308,
+        "throughput_tokens_per_s": 531.08,
+        "peak_vram_mb": 129.49,
+        "process_rss_mb": 2063.02
+      },
+      "energy": {
+        "power_source": "nvidia-smi",
+        "monitor_duration_s": 0.2205,
+        "power_samples": 5,
+        "avg_power_w": 17.246,
+        "peak_power_w": 18.06,
+        "total_energy_j": 4.0988,
+        "energy_per_inference_mj": 683.1389,
+        "tokens_per_joule": 23.421
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cuda_int8_few_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cuda",
+      "precision": "int4",
+      "prompt_mode": "zero_shot",
+      "load_time_s": 0.054,
+      "quantization": {
+        "precision": "int4",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 7308288,
+        "total_weight_mb": 6.9697,
+        "transformer_weight_bytes": 396288,
+        "transformer_weight_mb": 0.3779,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true,
+          "group_size": 32
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 168.33,
+        "avg_output_tokens": 8,
+        "total_generated_tokens": 48,
+        "avg_ttft_ms": 3.583,
+        "avg_tpot_ms": 2.767,
+        "avg_total_ms": 22.95,
+        "p50_total_ms": 22.836,
+        "p95_total_ms": 23.925,
+        "throughput_tokens_per_s": 348.59,
+        "peak_vram_mb": 120.62,
+        "process_rss_mb": 2100.71
+      },
+      "energy": {
+        "power_source": "nvidia-smi",
+        "monitor_duration_s": 0.1711,
+        "power_samples": 4,
+        "avg_power_w": 16.795,
+        "peak_power_w": 17.37,
+        "total_energy_j": 2.8558,
+        "energy_per_inference_mj": 475.9699,
+        "tokens_per_joule": 16.808
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cuda_int4_zero_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cuda",
+      "precision": "int4",
+      "prompt_mode": "few_shot",
+      "load_time_s": 0.048,
+      "quantization": {
+        "precision": "int4",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 7308288,
+        "total_weight_mb": 6.9697,
+        "transformer_weight_bytes": 396288,
+        "transformer_weight_mb": 0.3779,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true,
+          "group_size": 32
+        }
+      },
+      "fixed_point_activation_stats": null,
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 296.33,
+        "avg_output_tokens": 10.33,
+        "total_generated_tokens": 62,
+        "avg_ttft_ms": 3.804,
+        "avg_tpot_ms": 2.759,
+        "avg_total_ms": 29.556,
+        "p50_total_ms": 29.094,
+        "p95_total_ms": 35.065,
+        "throughput_tokens_per_s": 349.61,
+        "peak_vram_mb": 136.27,
+        "process_rss_mb": 2074.6
+      },
+      "energy": {
+        "power_source": "nvidia-smi",
+        "monitor_duration_s": 0.2124,
+        "power_samples": 5,
+        "avg_power_w": 16.704,
+        "peak_power_w": 17.79,
+        "total_energy_j": 3.7103,
+        "energy_per_inference_mj": 618.3833,
+        "tokens_per_joule": 16.71
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cuda_int4_few_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cuda",
+      "precision": "fixed_q4_12",
+      "prompt_mode": "zero_shot",
+      "load_time_s": 0.064,
+      "quantization": {
+        "precision": "fixed_q4_12",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 25979136,
+        "total_weight_mb": 24.7756,
+        "transformer_weight_bytes": 1403136,
+        "transformer_weight_mb": 1.3381,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true,
+          "weight_format": "Q4.12 (int16)",
+          "activation_format": "Q8.8 (int16)"
+        }
+      },
+      "fixed_point_activation_stats": {
+        "act_clipped_count": 0,
+        "act_elements_total": 40902400,
+        "act_clip_rate_pct": 0.0
+      },
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 168.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 5.57,
+        "avg_tpot_ms": 3.352,
+        "avg_total_ms": 55.844,
+        "p50_total_ms": 55.724,
+        "p95_total_ms": 57.072,
+        "throughput_tokens_per_s": 286.51,
+        "peak_vram_mb": 170.96,
+        "process_rss_mb": 2186.69
+      },
+      "energy": {
+        "power_source": "nvidia-smi",
+        "monitor_duration_s": 0.3687,
+        "power_samples": 6,
+        "avg_power_w": 16.4133,
+        "peak_power_w": 16.7,
+        "total_energy_j": 6.0565,
+        "energy_per_inference_mj": 1009.419,
+        "tokens_per_joule": 15.851
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cuda_fixed_q4_12_zero_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cuda",
+      "precision": "fixed_q4_12",
+      "prompt_mode": "few_shot",
+      "load_time_s": 0.041,
+      "quantization": {
+        "precision": "fixed_q4_12",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 25979136,
+        "total_weight_mb": 24.7756,
+        "transformer_weight_bytes": 1403136,
+        "transformer_weight_mb": 1.3381,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true,
+          "weight_format": "Q4.12 (int16)",
+          "activation_format": "Q8.8 (int16)"
+        }
+      },
+      "fixed_point_activation_stats": {
+        "act_clipped_count": 0,
+        "act_elements_total": 69459712,
+        "act_clip_rate_pct": 0.0
+      },
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 296.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 19.423,
+        "avg_tpot_ms": 15.92,
+        "avg_total_ms": 258.222,
+        "p50_total_ms": 257.498,
+        "p95_total_ms": 262.051,
+        "throughput_tokens_per_s": 61.96,
+        "peak_vram_mb": 238.4,
+        "process_rss_mb": 2186.69
+      },
+      "energy": {
+        "power_source": "nvidia-smi",
+        "monitor_duration_s": 1.5952,
+        "power_samples": 22,
+        "avg_power_w": 17.01,
+        "peak_power_w": 17.36,
+        "total_energy_j": 27.5399,
+        "energy_per_inference_mj": 4589.9777,
+        "tokens_per_joule": 3.486
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cuda_fixed_q4_12_few_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cuda",
+      "precision": "fixed_q8_8",
+      "prompt_mode": "zero_shot",
+      "load_time_s": 0.043,
+      "quantization": {
+        "precision": "fixed_q8_8",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 25979136,
+        "total_weight_mb": 24.7756,
+        "transformer_weight_bytes": 1403136,
+        "transformer_weight_mb": 1.3381,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true,
+          "weight_format": "Q8.8 (int16)",
+          "activation_format": "Q8.8 (int16)"
+        }
+      },
+      "fixed_point_activation_stats": {
+        "act_clipped_count": 0,
+        "act_elements_total": 40902400,
+        "act_clip_rate_pct": 0.0
+      },
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 168.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 18.112,
+        "avg_tpot_ms": 15.911,
+        "avg_total_ms": 256.773,
+        "p50_total_ms": 256.819,
+        "p95_total_ms": 259.97,
+        "throughput_tokens_per_s": 62.31,
+        "peak_vram_mb": 170.96,
+        "process_rss_mb": 2210.49
+      },
+      "energy": {
+        "power_source": "nvidia-smi",
+        "monitor_duration_s": 1.5797,
+        "power_samples": 22,
+        "avg_power_w": 16.6386,
+        "peak_power_w": 17.23,
+        "total_energy_j": 26.7174,
+        "energy_per_inference_mj": 4452.8948,
+        "tokens_per_joule": 3.593
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cuda_fixed_q8_8_zero_shot.jsonl"
+    },
+    {
+      "status": "ok",
+      "device": "cuda",
+      "precision": "fixed_q8_8",
+      "prompt_mode": "few_shot",
+      "load_time_s": 0.048,
+      "quantization": {
+        "precision": "fixed_q8_8",
+        "total_params": 12988992,
+        "transformer_params": 700992,
+        "total_weight_bytes": 25979136,
+        "total_weight_mb": 24.7756,
+        "transformer_weight_bytes": 1403136,
+        "transformer_weight_mb": 1.3381,
+        "quantized_linear_layers": 8,
+        "quantized_embeddings": 1,
+        "weight_clip_rate_pct": 0.0,
+        "extra": {
+          "quantize_embeddings": true,
+          "weight_format": "Q8.8 (int16)",
+          "activation_format": "Q8.8 (int16)"
+        }
+      },
+      "fixed_point_activation_stats": {
+        "act_clipped_count": 0,
+        "act_elements_total": 69459712,
+        "act_clip_rate_pct": 0.0
+      },
+      "performance": {
+        "total_inferences": 6,
+        "avg_input_tokens": 296.33,
+        "avg_output_tokens": 16,
+        "total_generated_tokens": 96,
+        "avg_ttft_ms": 6.912,
+        "avg_tpot_ms": 3.411,
+        "avg_total_ms": 58.08,
+        "p50_total_ms": 57.597,
+        "p95_total_ms": 60.677,
+        "throughput_tokens_per_s": 275.48,
+        "peak_vram_mb": 238.4,
+        "process_rss_mb": 2210.81
+      },
+      "energy": {
+        "power_source": "nvidia-smi",
+        "monitor_duration_s": 0.3844,
+        "power_samples": 7,
+        "avg_power_w": 16.56,
+        "peak_power_w": 17.28,
+        "total_energy_j": 6.4872,
+        "energy_per_inference_mj": 1081.2027,
+        "tokens_per_joule": 14.798
+      },
+      "nlp_metrics": {
+        "num_samples": 6,
+        "strict_valid_rate": 0.0,
+        "relaxed_valid_rate": 0.0,
+        "action_accuracy": 0.0,
+        "strict_exact_match": 0.0,
+        "operational_match": 0.0,
+        "intensity_mae": null,
+        "intensity_tol_acc": 0.0,
+        "duration_mae": null,
+        "duration_tol_acc": 0.0,
+        "move_turn_intensity_mae": null,
+        "move_turn_duration_mae": null,
+        "per_class_accuracy": {
+          "FWD": 0.0,
+          "BWD": 0.0,
+          "LEFT": 0.0,
+          "RIGHT": 0.0,
+          "RUN": 0.0,
+          "STOP": 0.0
+        },
+        "confusion_matrix": {
+          "FWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "BWD": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "LEFT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RIGHT": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "RUN": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          },
+          "STOP": {
+            "FWD": 0,
+            "BWD": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "RUN": 0,
+            "STOP": 0,
+            "INVALID": 1
+          }
+        }
+      },
+      "predictions_file": "predictions_cuda_fixed_q8_8_few_shot.jsonl"
+    }
+  ]
+}

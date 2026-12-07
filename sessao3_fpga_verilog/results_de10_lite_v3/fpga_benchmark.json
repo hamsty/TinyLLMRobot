@@ -1,0 +1,1118 @@
+[
+  {
+    "device": "de10_lite_max10_v3",
+    "clk_mhz": 50.0,
+    "sdram_mhz": 100.0,
+    "precision": "fp32",
+    "head_mode": "pruned",
+    "frozen_prefix": true,
+    "batched_prefill": true,
+    "avg_hw_total_ms": 165.25,
+    "avg_hw_ttft_ms": 56.81,
+    "avg_wall_ms": 222.75,
+    "avg_hw_tokens_per_s": 40.64,
+    "avg_hw_decode_tok_s": 61.49,
+    "est_chip_energy_mj": 70.44,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 1.0,
+      "relaxed_valid_rate": 1.0,
+      "action_accuracy": 1.0,
+      "strict_exact_match": 1.0,
+      "operational_match": 1.0,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 1.0,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 1.0,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 1.0,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 10,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  {
+    "device": "de10_lite_max10_v3",
+    "clk_mhz": 50.0,
+    "sdram_mhz": 100.0,
+    "precision": "fp32",
+    "head_mode": "full",
+    "frozen_prefix": true,
+    "batched_prefill": true,
+    "avg_hw_total_ms": 1242.44,
+    "avg_hw_ttft_ms": 197.32,
+    "avg_wall_ms": 1299.71,
+    "avg_hw_tokens_per_s": 5.36,
+    "avg_hw_decode_tok_s": 6.38,
+    "est_chip_energy_mj": 529.63,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 1.0,
+      "relaxed_valid_rate": 1.0,
+      "action_accuracy": 1.0,
+      "strict_exact_match": 1.0,
+      "operational_match": 1.0,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 1.0,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 1.0,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 1.0,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 10,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  {
+    "device": "de10_lite_max10_v3",
+    "clk_mhz": 50.0,
+    "sdram_mhz": 100.0,
+    "precision": "fp16",
+    "head_mode": "pruned",
+    "frozen_prefix": true,
+    "batched_prefill": true,
+    "avg_hw_total_ms": 114.76,
+    "avg_hw_ttft_ms": 53.3,
+    "avg_wall_ms": 171.98,
+    "avg_hw_tokens_per_s": 58.87,
+    "avg_hw_decode_tok_s": 108.5,
+    "est_chip_energy_mj": 48.92,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 1.0,
+      "relaxed_valid_rate": 1.0,
+      "action_accuracy": 1.0,
+      "strict_exact_match": 1.0,
+      "operational_match": 1.0,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 1.0,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 1.0,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 1.0,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 10,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  {
+    "device": "de10_lite_max10_v3",
+    "clk_mhz": 50.0,
+    "sdram_mhz": 100.0,
+    "precision": "fp16",
+    "head_mode": "full",
+    "frozen_prefix": true,
+    "batched_prefill": true,
+    "avg_hw_total_ms": 729.09,
+    "avg_hw_ttft_ms": 133.43,
+    "avg_wall_ms": 786.38,
+    "avg_hw_tokens_per_s": 9.14,
+    "avg_hw_decode_tok_s": 11.19,
+    "est_chip_energy_mj": 310.8,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 1.0,
+      "relaxed_valid_rate": 1.0,
+      "action_accuracy": 1.0,
+      "strict_exact_match": 1.0,
+      "operational_match": 1.0,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 1.0,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 1.0,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 1.0,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 10,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  {
+    "device": "de10_lite_max10_v3",
+    "clk_mhz": 50.0,
+    "sdram_mhz": 100.0,
+    "precision": "int8",
+    "head_mode": "pruned",
+    "frozen_prefix": true,
+    "batched_prefill": true,
+    "avg_hw_total_ms": 43.82,
+    "avg_hw_ttft_ms": 16.05,
+    "avg_wall_ms": 100.81,
+    "avg_hw_tokens_per_s": 153.77,
+    "avg_hw_decode_tok_s": 240.17,
+    "est_chip_energy_mj": 18.68,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 1.0,
+      "relaxed_valid_rate": 1.0,
+      "action_accuracy": 1.0,
+      "strict_exact_match": 1.0,
+      "operational_match": 1.0,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 1.0,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 1.0,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 1.0,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 10,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  {
+    "device": "de10_lite_max10_v3",
+    "clk_mhz": 50.0,
+    "sdram_mhz": 100.0,
+    "precision": "int8",
+    "head_mode": "full",
+    "frozen_prefix": true,
+    "batched_prefill": true,
+    "avg_hw_total_ms": 292.09,
+    "avg_hw_ttft_ms": 48.44,
+    "avg_wall_ms": 349.33,
+    "avg_hw_tokens_per_s": 22.82,
+    "avg_hw_decode_tok_s": 27.36,
+    "est_chip_energy_mj": 124.51,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 1.0,
+      "relaxed_valid_rate": 1.0,
+      "action_accuracy": 1.0,
+      "strict_exact_match": 1.0,
+      "operational_match": 1.0,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 1.0,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 1.0,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 1.0,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 10,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  {
+    "device": "de10_lite_max10_v3",
+    "clk_mhz": 50.0,
+    "sdram_mhz": 100.0,
+    "precision": "int4",
+    "head_mode": "pruned",
+    "frozen_prefix": true,
+    "batched_prefill": true,
+    "avg_hw_total_ms": 27.3,
+    "avg_hw_ttft_ms": 10.53,
+    "avg_wall_ms": 83.78,
+    "avg_hw_tokens_per_s": 246.37,
+    "avg_hw_decode_tok_s": 396.12,
+    "est_chip_energy_mj": 11.64,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 0.9833,
+      "relaxed_valid_rate": 0.9833,
+      "action_accuracy": 0.9833,
+      "strict_exact_match": 0.9833,
+      "operational_match": 0.9833,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 0.9833,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 0.9833,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 0.9,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 9,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 1
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  {
+    "device": "de10_lite_max10_v3",
+    "clk_mhz": 50.0,
+    "sdram_mhz": 100.0,
+    "precision": "int4",
+    "head_mode": "full",
+    "frozen_prefix": true,
+    "batched_prefill": true,
+    "avg_hw_total_ms": 164.91,
+    "avg_hw_ttft_ms": 28.56,
+    "avg_wall_ms": 222.07,
+    "avg_hw_tokens_per_s": 40.21,
+    "avg_hw_decode_tok_s": 48.65,
+    "est_chip_energy_mj": 70.3,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 0.9833,
+      "relaxed_valid_rate": 0.9833,
+      "action_accuracy": 0.9833,
+      "strict_exact_match": 0.9833,
+      "operational_match": 0.9833,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 0.9833,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 0.9833,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 0.9,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 9,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 1
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  {
+    "device": "de10_lite_max10_v3",
+    "clk_mhz": 50.0,
+    "sdram_mhz": 100.0,
+    "precision": "fixed_q4_12",
+    "head_mode": "pruned",
+    "frozen_prefix": true,
+    "batched_prefill": true,
+    "avg_hw_total_ms": 80.41,
+    "avg_hw_ttft_ms": 28.34,
+    "avg_wall_ms": 137.49,
+    "avg_hw_tokens_per_s": 83.62,
+    "avg_hw_decode_tok_s": 128.05,
+    "est_chip_energy_mj": 34.28,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 1.0,
+      "relaxed_valid_rate": 1.0,
+      "action_accuracy": 1.0,
+      "strict_exact_match": 1.0,
+      "operational_match": 1.0,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 1.0,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 1.0,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 1.0,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 10,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  {
+    "device": "de10_lite_max10_v3",
+    "clk_mhz": 50.0,
+    "sdram_mhz": 100.0,
+    "precision": "fixed_q4_12",
+    "head_mode": "full",
+    "frozen_prefix": true,
+    "batched_prefill": true,
+    "avg_hw_total_ms": 571.76,
+    "avg_hw_ttft_ms": 92.43,
+    "avg_wall_ms": 628.83,
+    "avg_hw_tokens_per_s": 11.65,
+    "avg_hw_decode_tok_s": 13.91,
+    "est_chip_energy_mj": 243.73,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 1.0,
+      "relaxed_valid_rate": 1.0,
+      "action_accuracy": 1.0,
+      "strict_exact_match": 1.0,
+      "operational_match": 1.0,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 1.0,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 1.0,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 1.0,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 10,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  {
+    "device": "de10_lite_max10_v3",
+    "clk_mhz": 50.0,
+    "sdram_mhz": 100.0,
+    "precision": "fixed_q8_8",
+    "head_mode": "pruned",
+    "frozen_prefix": true,
+    "batched_prefill": true,
+    "avg_hw_total_ms": 80.41,
+    "avg_hw_ttft_ms": 28.34,
+    "avg_wall_ms": 137.53,
+    "avg_hw_tokens_per_s": 83.62,
+    "avg_hw_decode_tok_s": 128.05,
+    "est_chip_energy_mj": 34.28,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 1.0,
+      "relaxed_valid_rate": 1.0,
+      "action_accuracy": 1.0,
+      "strict_exact_match": 1.0,
+      "operational_match": 1.0,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 1.0,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 1.0,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 1.0,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 10,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  {
+    "device": "de10_lite_max10_v3",
+    "clk_mhz": 50.0,
+    "sdram_mhz": 100.0,
+    "precision": "fixed_q8_8",
+    "head_mode": "full",
+    "frozen_prefix": true,
+    "batched_prefill": true,
+    "avg_hw_total_ms": 571.76,
+    "avg_hw_ttft_ms": 92.43,
+    "avg_wall_ms": 629.04,
+    "avg_hw_tokens_per_s": 11.65,
+    "avg_hw_decode_tok_s": 13.91,
+    "est_chip_energy_mj": 243.73,
+    "nlp_metrics": {
+      "num_samples": 60,
+      "strict_valid_rate": 1.0,
+      "relaxed_valid_rate": 1.0,
+      "action_accuracy": 1.0,
+      "strict_exact_match": 1.0,
+      "operational_match": 1.0,
+      "intensity_mae": 0.0,
+      "intensity_tol_acc": 1.0,
+      "duration_mae": 0.0,
+      "duration_tol_acc": 1.0,
+      "move_turn_intensity_mae": 0.0,
+      "move_turn_duration_mae": 0.0,
+      "per_class_accuracy": {
+        "FWD": 1.0,
+        "BWD": 1.0,
+        "LEFT": 1.0,
+        "RIGHT": 1.0,
+        "RUN": 1.0,
+        "STOP": 1.0
+      },
+      "confusion_matrix": {
+        "FWD": {
+          "FWD": 10,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "BWD": {
+          "FWD": 0,
+          "BWD": 10,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "LEFT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 10,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RIGHT": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 10,
+          "RUN": 0,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "RUN": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 10,
+          "STOP": 0,
+          "INVALID": 0
+        },
+        "STOP": {
+          "FWD": 0,
+          "BWD": 0,
+          "LEFT": 0,
+          "RIGHT": 0,
+          "RUN": 0,
+          "STOP": 10,
+          "INVALID": 0
+        }
+      }
+    }
+  }
+]

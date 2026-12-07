@@ -1,0 +1,16 @@
+Analysis & Synthesis Status : Successful - Mon Dec  7 01:31:43 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : de10_lite_tiny_llm
+Top-level Entity Name : de10_lite_tiny_llm_top
+Family : MAX 10
+Total logic elements : 26,160
+    Total combinational functions : 23,889
+    Dedicated logic registers : 7,855
+Total registers : 7855
+Total pins : 112
+Total virtual pins : 0
+Total memory bits : 1,030,563
+Embedded Multiplier 9-bit elements : 134
+Total PLLs : 1
+UFM blocks : 0
+ADC blocks : 0

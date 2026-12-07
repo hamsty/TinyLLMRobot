@@ -1,0 +1,120 @@
+// ============================================================================
+// pll_sys_adc.v - MAX 10 Hardware ALTPLL Wrapper (Pure Verilog-2001)
+//
+// Single MAX 10 PLL (VCO = 600.0 MHz from 50.0 MHz MAX10_CLK1_50):
+//   c0 : clk_core  =  50.0 MHz (C0=12, phase  0 deg -> Accelerator core + UART)
+//   c1 : clk_sdram = 100.0 MHz (C1=6,  phase  0 deg -> 200 MB/s SDRAM ctrl)
+//   c2 : dram_clk  = 100.0 MHz (C2=6,  phase -60 deg = -1667 ps -> DRAM_CLK)
+// ============================================================================
+module pll_sys_adc (
+    input  wire inclk_50,
+    input  wire areset,
+    output wire clk_core,
+    output wire clk_sdram,
+    output wire dram_clk,
+    output wire locked
+);
+    wire [4:0] sys_clk_bus;
+
+    assign clk_core  = sys_clk_bus[0];
+    assign clk_sdram = sys_clk_bus[1];
+    assign dram_clk  = sys_clk_bus[2];
+
+    altpll #(
+        .bandwidth_type("AUTO"),
+        .clk0_divide_by(1),
+        .clk0_duty_cycle(50),
+        .clk0_multiply_by(1),
+        .clk0_phase_shift("0"),
+        .clk1_divide_by(1),
+        .clk1_duty_cycle(50),
+        .clk1_multiply_by(2),
+        .clk1_phase_shift("0"),
+        .clk2_divide_by(1),
+        .clk2_duty_cycle(50),
+        .clk2_multiply_by(2),
+        .clk2_phase_shift("-1667"),
+        .compensate_clock("CLK0"),
+        .inclk0_input_frequency(20000),
+        .intended_device_family("MAX 10"),
+        .lpm_type("altpll"),
+        .operation_mode("NORMAL"),
+        .pll_type("AUTO"),
+        .port_activeclock("PORT_UNUSED"),
+        .port_areset("PORT_USED"),
+        .port_clkbad0("PORT_UNUSED"),
+        .port_clkbad1("PORT_UNUSED"),
+        .port_clkloss("PORT_UNUSED"),
+        .port_clkswitch("PORT_UNUSED"),
+        .port_configupdate("PORT_UNUSED"),
+        .port_fbin("PORT_UNUSED"),
+        .port_inclk0("PORT_USED"),
+        .port_inclk1("PORT_UNUSED"),
+        .port_locked("PORT_USED"),
+        .port_pfdena("PORT_UNUSED"),
+        .port_phasecounterselect("PORT_UNUSED"),
+        .port_phasedone("PORT_UNUSED"),
+        .port_phasestep("PORT_UNUSED"),
+        .port_phaseupdown("PORT_UNUSED"),
+        .port_pllena("PORT_UNUSED"),
+        .port_scanaclr("PORT_UNUSED"),
+        .port_scanclk("PORT_UNUSED"),
+        .port_scanclkena("PORT_UNUSED"),
+        .port_scandata("PORT_UNUSED"),
+        .port_scandataout("PORT_UNUSED"),
+        .port_scandone("PORT_UNUSED"),
+        .port_scanread("PORT_UNUSED"),
+        .port_scanwrite("PORT_UNUSED"),
+        .port_clk0("PORT_USED"),
+        .port_clk1("PORT_USED"),
+        .port_clk2("PORT_USED"),
+        .port_clk3("PORT_UNUSED"),
+        .port_clk4("PORT_UNUSED"),
+        .port_clk5("PORT_UNUSED"),
+        .port_clkena0("PORT_UNUSED"),
+        .port_clkena1("PORT_UNUSED"),
+        .port_clkena2("PORT_UNUSED"),
+        .port_clkena3("PORT_UNUSED"),
+        .port_clkena4("PORT_UNUSED"),
+        .port_clkena5("PORT_UNUSED"),
+        .width_clock(5)
+    ) u_pll_sys (
+        .areset             (areset),
+        .inclk              ({1'b0, inclk_50}),
+        .clk                (sys_clk_bus),
+        .locked             (locked),
+        .activeclock        (),
+        .clkbad             (),
+        .clkena             ({6{1'b1}}),
+        .clkloss            (),
+        .clkswitch          (1'b0),
+        .configupdate       (1'b0),
+        .enable0            (),
+        .enable1            (),
+        .extclk             (),
+        .extclkena          ({4{1'b1}}),
+        .fbin               (1'b1),
+        .fbmimicbidir       (),
+        .fbout              (),
+        .fref               (),
+        .icdrclk            (),
+        .pfdena             (1'b1),
+        .phasecounterselect ({4{1'b1}}),
+        .phasedone          (),
+        .phasestep          (1'b1),
+        .phaseupdown        (1'b1),
+        .pllena             (1'b1),
+        .scanaclr           (1'b0),
+        .scanclk            (1'b0),
+        .scanclkena         (1'b1),
+        .scandata           (1'b0),
+        .scandataout        (),
+        .scandone           (),
+        .scanread           (1'b0),
+        .scanwrite          (1'b0),
+        .sclkout0           (),
+        .sclkout1           (),
+        .vcooverrange       (),
+        .vcounderrange      ()
+    );
+endmodule

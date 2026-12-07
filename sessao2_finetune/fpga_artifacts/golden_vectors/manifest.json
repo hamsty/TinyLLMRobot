@@ -1,0 +1,38 @@
+[
+  {
+    "id": "fwd_01",
+    "expected": "FWD|50|3",
+    "fixed_q4_12_predicted": "FWD|50|3",
+    "match_exact": true
+  },
+  {
+    "id": "bwd_01",
+    "expected": "BWD|40|2",
+    "fixed_q4_12_predicted": "BWD|40|2",
+    "match_exact": true
+  },
+  {
+    "id": "left_01",
+    "expected": "LEFT|50|2",
+    "fixed_q4_12_predicted": "LEFT|50|2",
+    "match_exact": true
+  },
+  {
+    "id": "right_01",
+    "expected": "RIGHT|60|2",
+    "fixed_q4_12_predicted": "RIGHT|60|2",
+    "match_exact": true
+  },
+  {
+    "id": "run_01",
+    "expected": "RUN|100|5",
+    "fixed_q4_12_predicted": "RUN|100|5",
+    "match_exact": true
+  },
+  {
+    "id": "stop_01",
+    "expected": "STOP|0|0",
+    "fixed_q4_12_predicted": "STOP|0|0",
+    "match_exact": true
+  }
+]
